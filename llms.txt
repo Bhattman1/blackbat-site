@@ -11,6 +11,9 @@
 
 - [How to learn cybersecurity from zero](https://blackbatterminal.com/learn-cybersecurity-from-zero.html): a step-by-step beginner's plan
 - [A Duolingo-style app for cybersecurity](https://blackbatterminal.com/cybersecurity-app-like-duolingo.html): what Blackbat is and how it teaches
+- [The best ways to learn cybersecurity in 2026](https://blackbatterminal.com/best-ways-to-learn-cybersecurity.html): apps, labs and free courses compared
+- [Cybersecurity glossary](https://blackbatterminal.com/cybersecurity-glossary.html): 194 security and networking terms in plain English
+- [Security+ study plan](https://blackbatterminal.com/security-plus-study-plan.html): how long to study and an 8-week SY0-701 plan
 - [12-week cybersecurity roadmap](https://blackbatterminal.com/roadmap.html)
 - [Cybersecurity career quiz](https://blackbatterminal.com/career-quiz.html): which security career fits you
 
@@ -19,6 +22,9 @@
 - [Security+ practice questions (SY0-701)](https://blackbatterminal.com/security-plus-practice-questions.html)
 - [Network+ practice questions (N10-009)](https://blackbatterminal.com/network-plus-practice-questions.html)
 - [A+ practice questions (220-1201 and 220-1202)](https://blackbatterminal.com/a-plus-practice-questions.html)
+- [CCNA practice questions (200-301)](https://blackbatterminal.com/ccna-practice-questions.html)
+- [ISC2 Certified in Cybersecurity (CC) practice questions](https://blackbatterminal.com/isc2-cc-practice-questions.html)
+- [AWS Cloud Practitioner practice questions (CLF-C02)](https://blackbatterminal.com/aws-cloud-practitioner-practice-questions.html)
 
 ## Optional
 
