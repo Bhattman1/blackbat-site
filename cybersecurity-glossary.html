@@ -1,0 +1,1737 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cybersecurity Glossary: 194 Terms Explained Simply | Blackbat</title>
+  <meta name="description" content="A plain-English cybersecurity glossary for beginners: what phishing, ransomware, firewalls, VPNs, MFA, zero trust, XSS, SQL injection and more actually mean." />
+  <link rel="canonical" href="https://blackbatterminal.com/cybersecurity-glossary.html" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <meta property="og:title" content="Cybersecurity Glossary: 194 Terms Explained Simply | Blackbat" />
+  <meta property="og:description" content="A plain-English cybersecurity glossary for beginners: what phishing, ransomware, firewalls, VPNs, MFA, zero trust, XSS, SQL injection and more actually mean." />
+  <meta property="og:url" content="https://blackbatterminal.com/cybersecurity-glossary.html" />
+  <meta property="og:site_name" content="Blackbat Terminal" />
+  <meta property="og:image" content="https://blackbatterminal.com/assets/og-image.png" />
+  <meta property="og:type" content="article" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cybersecurity Glossary: 194 Terms Explained Simply | Blackbat" />
+  <meta name="twitter:description" content="A plain-English cybersecurity glossary for beginners: what phishing, ransomware, firewalls, VPNs, MFA, zero trust, XSS, SQL injection and more actually mean." />
+  <meta name="twitter:image" content="https://blackbatterminal.com/assets/og-image.png" />
+  <meta name="theme-color" content="#050505" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+  <script src="js/attribution.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "name": "Blackbat cybersecurity glossary",
+  "url": "https://blackbatterminal.com/cybersecurity-glossary.html",
+  "hasDefinedTerm": [
+    {
+      "@type": "DefinedTerm",
+      "name": "access control",
+      "description": "The rules that decide who can use or see a resource, and what they can do with it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#access-control"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "ACL",
+      "description": "A list of rules saying which users or traffic are allowed or denied.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#acl"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Adversary-in-the-Middle",
+      "description": "An attack where someone positions themselves between two parties, relaying and possibly reading or altering traffic while both sides think they're talking directly.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#adversary-in-the-middle"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "AES",
+      "description": "The most widely used symmetric encryption algorithm, trusted for protecting data.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#aes"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "AP",
+      "description": "A device that creates a Wi-Fi network so wireless devices can join the wired network.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ap"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "API",
+      "description": "A defined way for programs to talk to each other — like a menu of requests one app can make to another.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#api"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "ARP",
+      "description": "How a device on a local network finds which machine owns an IP address. It trusts any answer, which attackers can abuse.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#arp"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "asymmetric encryption",
+      "description": "Encryption that uses a pair of keys: a public key to lock and a private key to unlock.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#asymmetric-encryption"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Attack Surface",
+      "description": "All the points where an attacker could try to get in or extract data: open ports, apps, APIs, accounts, devices, and even people.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#attack-surface"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "authentication",
+      "description": "Proving who you are, for example with a password, fingerprint or code.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#authentication"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "authorization",
+      "description": "Deciding what you're allowed to do once the system knows who you are.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#authorization"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "availability zone",
+      "description": "One or more separate data centres inside a cloud region. Using several keeps you running if one fails.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#availability-zone"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "AWS",
+      "description": "Amazon's cloud platform: rent servers, storage and other services over the internet instead of owning hardware.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#aws"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "AWS region",
+      "description": "A geographic area where a cloud provider has data centres, such as eu-west-2 in London.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#aws-region"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "backdoor",
+      "description": "A hidden way into a system that skips the normal login.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#backdoor"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "bandwidth",
+      "description": "How much data a connection can carry at once.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#bandwidth"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "baseline",
+      "description": "A record of what normal looks like (settings, traffic, behaviour), so changes stand out.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#baseline"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "BEC",
+      "description": "A scam where an attacker poses as a boss or supplier over email to trick staff into sending money or data.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#bec"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "BIOS",
+      "description": "The first software that runs when a computer powers on; it checks the hardware and starts the operating system.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#bios"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "botnet",
+      "description": "A network of infected devices that an attacker controls remotely, often used to send spam or flood websites.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#botnet"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "brute force",
+      "description": "Guessing passwords or keys by trying every possibility until one works.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#brute-force"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "C2",
+      "description": "The server an attacker uses to send instructions to infected machines and receive stolen data.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "CA",
+      "description": "A trusted organisation that vouches for websites by signing their certificates. Browsers come with a list of CAs they trust.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ca"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "CDN",
+      "description": "Servers spread around the world that keep copies of a site's content close to users so it loads faster.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#cdn"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "certificate",
+      "description": "A digital ID card that proves a website or server is who it claims to be, signed by a trusted authority.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#certificate"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "CIA Triad",
+      "description": "The three core goals of information security: keep data private (confidentiality), accurate and unaltered (integrity), and accessible when needed (availability).",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#cia-triad"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "cipher",
+      "description": "The method (algorithm) used to encrypt and decrypt data.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#cipher"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "ciphertext",
+      "description": "Data after it's been encrypted — unreadable without the key.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ciphertext"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "confidentiality",
+      "description": "Keeping data secret from anyone who isn't supposed to see it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#confidentiality"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "container",
+      "description": "A lightweight package holding an app and everything it needs to run, so it behaves the same anywhere.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#container"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "cookie",
+      "description": "A small piece of data a website stores in your browser, often used to remember that you're logged in.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#cookie"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "CPU",
+      "description": "The processor — the chip that runs a computer's instructions.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#cpu"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Credential Stuffing",
+      "description": "An automated attack that tries username and password pairs leaked in one breach against other services, betting that people reuse passwords.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#credential-stuffing"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "CSP",
+      "description": "A website setting that tells the browser which scripts may run, which limits the damage of XSS.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#csp"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "CSPRNG",
+      "description": "A random number generator built so its output can't be predicted. Used to make keys and passwords.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#csprng"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "CSRF",
+      "description": "An attack where another site causes your browser to send a request to an application you're signed in to. Because the browser attaches your cookies automatically, the request looks legitimate.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#csrf"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "CVE",
+      "description": "A public catalogue that gives each disclosed vulnerability a unique identifier, so vendors, scanners and defenders can all refer to the same issue unambiguously.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#cve"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Data Poisoning",
+      "description": "Tampering with training or fine-tuning data so the resulting model learns hidden behaviours, biases or backdoors.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#data-poisoning"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "DDoS",
+      "description": "Distributed Denial of Service: flooding a service with traffic from many machines so real users can't reach it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ddos"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "default gateway",
+      "description": "The router a device sends traffic to when the destination isn't on its own local network.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#default-gateway"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Defense in Depth",
+      "description": "Using several independent security controls so that if one fails or is bypassed, others still protect the system.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#defense-in-depth"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "DHCP",
+      "description": "Hands a device its network settings automatically when it joins, such as its IP address.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#dhcp"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "digital signature",
+      "description": "A cryptographic stamp that proves who sent something and that it wasn't changed on the way.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#digital-signature"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "DMZ",
+      "description": "A buffer zone between the internet and the internal network, where public-facing servers live.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#dmz"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "DNS",
+      "description": "The internet's phone book. It looks up the IP address that belongs to a name like example.com.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#dns"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "EC2",
+      "description": "AWS's virtual servers — computers you rent by the hour or second.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ec2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "EDR",
+      "description": "Security software on laptops and servers that records what happens on them and helps stop and investigate attacks.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#edr"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "encryption",
+      "description": "Scrambling data so only someone with the right key can read it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#encryption"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "endpoint",
+      "description": "Any device at the edge of a network that people use, such as a laptop, phone or server.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#endpoint"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "evil twin",
+      "description": "A fake Wi-Fi network named to look like a real one, so people connect to it and the attacker can watch their traffic.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#evil-twin"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Excessive Agency",
+      "description": "Giving an LLM-based system more functions, permissions or autonomy than it needs, so a manipulated or mistaken model can cause real damage.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#excessive-agency"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "exploit",
+      "description": "Code or a technique that takes advantage of a vulnerability to make a system do something it shouldn't.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#exploit"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "false positive",
+      "description": "An alert that fires when nothing bad actually happened.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#false-positive"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "firewall",
+      "description": "A security guard for network traffic. It checks connections against rules and blocks the ones that aren't allowed.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#firewall"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "forensics",
+      "description": "Investigating devices and data after an incident to find out what happened, in a way that would stand up as evidence.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#forensics"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "gateway",
+      "description": "A device that connects one network to another, usually your network to the internet.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#gateway"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "GID",
+      "description": "The number Linux uses to identify a group of accounts that share permissions.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#gid"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "GPU",
+      "description": "A chip built for doing many calculations at once. AI models are trained and run on them.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#gpu"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "handshake",
+      "description": "The opening back-and-forth where two devices agree to start talking and set up the connection.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#handshake"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "hardening",
+      "description": "Making a system harder to attack by removing what it doesn't need and locking down settings.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#hardening"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "hash",
+      "description": "A fixed-length fingerprint of some data. The same input always gives the same hash, but you can't turn a hash back into the input.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#hash"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "honeypot",
+      "description": "A decoy system set up to attract attackers so defenders can watch what they do.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#honeypot"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "HTTP",
+      "description": "The rules browsers and websites use to send pages back and forth. On its own it isn't encrypted, and it uses port 80.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#http"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "HttpOnly",
+      "description": "A cookie setting that hides the cookie from scripts on the page, so injected code can't steal a login.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#httponly"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "HTTPS",
+      "description": "The secure version of HTTP: web traffic encrypted with TLS, shown by the padlock in your browser.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#https"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Human-in-the-Loop",
+      "description": "A design where an AI proposes actions but a human must approve high-impact ones, like sending money, deleting data or emailing customers, before they happen.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#human-in-the-loop"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "hypervisor",
+      "description": "The software that creates and runs virtual machines and keeps them separate.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#hypervisor"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "IaaS",
+      "description": "Renting raw virtual computers, storage and networks. You install and look after everything that runs on them.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#iaas"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "IAM",
+      "description": "The system for managing who can log in and what each user or service is allowed to do.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#iam"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "ICMP",
+      "description": "Messages networks use to report problems and test whether a device is reachable. The ping tool uses it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#icmp"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "IDOR",
+      "description": "A vulnerability where an application exposes internal object IDs without properly checking authorization.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#idor"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "IDS",
+      "description": "A tool that watches network or system activity and alerts when it spots signs of an attack. It warns but doesn't block.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ids"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Indirect Prompt Injection",
+      "description": "A prompt injection where the instructions aren't typed by the user but hidden in external content the AI processes, such as a web page, email or document.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#indirect-prompt-injection"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "inference",
+      "description": "Using a finished AI model to get an answer, as opposed to training it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#inference"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "integrity",
+      "description": "Making sure data hasn't been changed by someone who shouldn't change it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#integrity"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "IOC",
+      "description": "Observable evidence that a system may have been breached, such as a known-malicious file hash, IP address, domain or unusual scheduled task.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ioc"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "IP",
+      "description": "The set of rules that gives every device on a network an address and gets data to the right one.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ip"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "IP address",
+      "description": "A device's address on a network, like 192.168.1.10, so data knows where to go.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ip-address"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "IPS",
+      "description": "Like an IDS, but it can also block the suspicious traffic it spots.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ips"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Jailbreaking",
+      "description": "Crafting prompts, using role-play, hypotheticals, encodings or long conversations, to get a model to produce output its safety training is meant to refuse.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#jailbreaking"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Kerberoasting",
+      "description": "An Active Directory attack where any domain user requests Kerberos service tickets for accounts with SPNs, then cracks them offline to recover the service account's password.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#kerberoasting"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Kerberos",
+      "description": "Kerberos is the authentication protocol behind Active Directory. You prove your identity once to the Key Distribution Center and get tickets that grant access to services.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#kerberos"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "kernel",
+      "description": "The core of an operating system, which talks directly to the hardware.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#kernel"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "keylogger",
+      "description": "Malware or a device that records every key you press, including passwords.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#keylogger"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "LAN",
+      "description": "A network in one place, like a home or office.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#lan"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "latency",
+      "description": "How long data takes to travel from one point to another — the delay.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#latency"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Lateral Movement",
+      "description": "Techniques attackers use to move from their first foothold to other systems in a network, looking for valuable data or higher privileges.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#lateral-movement"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Least Privilege",
+      "description": "The principle that every user, process and service gets the minimum permissions required to do its job, and nothing more.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#least-privilege"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "LLM",
+      "description": "An AI model trained on huge amounts of text that can write and answer questions, like the one behind a chatbot.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#llm"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "load balancer",
+      "description": "A device or service that spreads incoming traffic across several servers so no single one gets overwhelmed.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#load-balancer"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "loopback",
+      "description": "A computer's address for talking to itself, usually 127.0.0.1. Traffic sent there never leaves the machine.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#loopback"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "MAC address",
+      "description": "A unique hardware ID burned into a device's network card, used to deliver data on the local network.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#mac-address"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "malware",
+      "description": "Short for malicious software: any program built to harm a device, steal data or spy on someone.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#malware"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "man-in-the-middle",
+      "description": "An attacker secretly sitting between two people or devices, reading or changing what passes between them.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#man-in-the-middle"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "MFA",
+      "description": "Logging in with two or more kinds of proof, such as a password plus a code from your phone.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#mfa"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "NAT",
+      "description": "Lets many devices on a private network share one public IP address on the internet.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#nat"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "nonce",
+      "description": "A number used only once, so the same message can't be replayed or produce the same encrypted output twice.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#nonce"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Open Redirect",
+      "description": "A flaw where an application redirects users to any URL given in a parameter, so a link on a trusted domain can send people somewhere malicious.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#open-redirect"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "OS",
+      "description": "The main software that runs a computer, like Windows, macOS or Linux.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#os"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "OSI",
+      "description": "A 7-layer model that breaks network communication into steps, from physical cables (layer 1) up to apps (layer 7).",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#osi"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "OSPF",
+      "description": "A routing protocol routers use to share routes with each other and work out the fastest path.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ospf"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Output Validation",
+      "description": "Checking and sanitising model output before passing it to browsers, shells, databases or APIs. Skipping this is called insecure output handling.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#output-validation"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "OWASP",
+      "description": "A non-profit that publishes free web security guides, including the well-known Top 10 list of web risks.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#owasp"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "PaaS",
+      "description": "A cloud service that runs your code for you. The provider looks after the servers and their updates.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#paas"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "packet",
+      "description": "A small chunk of data sent across a network. Big messages are split into many packets.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#packet"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Pass-the-Hash",
+      "description": "An attack where a stolen NTLM password hash is used directly to authenticate to other Windows systems, without ever cracking it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#pass-the-hash"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "passkey",
+      "description": "A password replacement stored on your device. It only works on the real website, so fake login pages can't steal it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#passkey"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Password Spraying",
+      "description": "A login attack that tries a few common passwords across many accounts, instead of many passwords against one account, to stay under lockout limits.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#password-spraying"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "patch",
+      "description": "An update that fixes a bug or security hole in software.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#patch"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Path Traversal",
+      "description": "A vulnerability where user input is used to build a file path, letting an attacker step outside the intended directory with sequences like ../.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#path-traversal"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "payload",
+      "description": "The part of an attack that does the actual damage once it gets in, such as installing malware or stealing data.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#payload"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "phishing",
+      "description": "A fake message (usually email) pretending to be someone trusted, to trick you into clicking a link or handing over details.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#phishing"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "PII",
+      "description": "Data that can identify a person, such as a name, address or ID number.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#pii"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "plaintext",
+      "description": "Data in its normal, readable form, before it's encrypted.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#plaintext"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "port",
+      "description": "A numbered door on a device that lets traffic reach a specific service, like 443 for secure websites.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#port"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "pretexting",
+      "description": "Inventing a believable story to get someone to hand over information or access.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#pretexting"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "private key",
+      "description": "The secret half of a key pair. Only its owner should ever have it; it decrypts and signs.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#private-key"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Privilege Escalation",
+      "description": "Gaining more permissions than you were granted. Vertical escalation moves up (user → admin); horizontal escalation moves sideways into another account at the same level.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#privilege-escalation"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Prompt Injection",
+      "description": "An attack where input to a large language model contains instructions that override or subvert what the developer intended it to do.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#prompt-injection"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "protocol",
+      "description": "An agreed set of rules for how devices talk to each other.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#protocol"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "proxy",
+      "description": "A middleman server that makes requests on your behalf, hiding or filtering what passes through.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#proxy"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "public key",
+      "description": "The shareable half of a key pair. Anyone can use it to encrypt to you or check your signature.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#public-key"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "quishing",
+      "description": "Phishing with a QR code, so you can't see where the link goes before you open it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#quishing"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "RAID",
+      "description": "Combining several drives so data survives if one fails, or so reads and writes go faster.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#raid"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "rainbow table",
+      "description": "A precomputed list of passwords and their hashes, used to crack stolen hashes quickly. Salting defeats it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#rainbow-table"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "RAM",
+      "description": "A computer's short-term memory. Fast, but cleared when the power goes off.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ram"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "ransomware",
+      "description": "Malware that locks or encrypts your files and demands payment to unlock them.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ransomware"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "RCE",
+      "description": "A class of vulnerability that lets an attacker execute arbitrary code on a target system over a network, without physical access.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#rce"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "RDP",
+      "description": "RDP gives a full graphical session on a remote Windows machine, by default over TCP port 3389.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#rdp"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "reconnaissance",
+      "description": "The information-gathering stage of an attack, where the attacker learns about the target before striking.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#reconnaissance"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "rootkit",
+      "description": "Malware that hides deep in a system to keep an attacker's access secret, often from the security tools themselves.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#rootkit"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "router",
+      "description": "A device that connects different networks together and decides the best path for data to take between them.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#router"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "RSA",
+      "description": "A widely used asymmetric (public/private key) encryption algorithm, named after its inventors.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#rsa"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "S3",
+      "description": "AWS's file storage service. Files live in 'buckets' that you control access to.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#s3"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SaaS",
+      "description": "Finished software you just log in to and use, like Gmail or Microsoft 365.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#saas"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Salt",
+      "description": "A unique random value added to each password before it's hashed, so two users with the same password end up with different stored hashes.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#salt"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SameSite",
+      "description": "A cookie setting that stops other websites sending your cookie, which blocks most CSRF attacks.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#samesite"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "sandbox",
+      "description": "An isolated space where suspicious files or code can run without being able to harm the real system.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#sandbox"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "segmentation",
+      "description": "Splitting a network into separate zones so an attacker who gets into one can't easily reach the rest.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#segmentation"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Separation of Duties",
+      "description": "Splitting critical tasks so no one person can complete them alone, reducing both fraud and the impact of a single compromised account.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#separation-of-duties"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Session Hijacking",
+      "description": "Taking over a user's authenticated session by obtaining their session token, usually a cookie, so the attacker is treated as that user.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#session-hijacking"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SHA",
+      "description": "A family of hashing algorithms. SHA-256 is the common one today.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#sha"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "shell",
+      "description": "A text window where you type commands for the computer to run.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#shell"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SIEM",
+      "description": "A tool that collects logs from across an organisation in one place and raises alerts when something looks wrong.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#siem"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Slopsquatting",
+      "description": "Code assistants sometimes suggest packages that don't exist. Attackers publish malicious packages under those names and wait for developers to install them.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#slopsquatting"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "smishing",
+      "description": "Phishing by text message, usually with a link to a fake site.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#smishing"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SMS",
+      "description": "Ordinary phone text messages.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#sms"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SMTP",
+      "description": "SMTP moves email between servers. On its own, it doesn't verify that the From address is genuine.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#smtp"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SOC",
+      "description": "The team (and room) that watches an organisation's systems around the clock and responds to alerts.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#soc"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "social engineering",
+      "description": "Manipulating people rather than computers, for example pretending to be IT support to get someone's password.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#social-engineering"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Spear Phishing",
+      "description": "A targeted phishing attack that uses researched details, like your name, role, colleagues or current projects, to make a malicious message convincing.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#spear-phishing"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "spoofing",
+      "description": "Faking an identity, like an email address or IP address, so something looks like it came from a trusted source.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#spoofing"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "spyware",
+      "description": "Malware that secretly watches what you do and sends it to someone else.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#spyware"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SQL Injection",
+      "description": "An attack where input is inserted into a database query as code instead of data, letting an attacker change what the query does.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#sql-injection"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SSD",
+      "description": "Storage with no moving parts — much faster than an old spinning hard drive.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ssd"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SSH",
+      "description": "A secure way to log in to another computer over the network and type commands on it. It uses port 22.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ssh"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SSID",
+      "description": "The name of a Wi-Fi network — what you see in the list when you connect.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ssid"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SSRF",
+      "description": "A vulnerability where an application fetches a URL supplied by the user, letting an attacker make the server send requests to places it shouldn't, often internal systems the attacker can't reach directly.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#ssrf"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "storage bucket",
+      "description": "A cloud folder for files. Its settings decide who can open them, and one wrong setting can make it public.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#storage-bucket"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "STP",
+      "description": "Stops network switches from forming loops that would send traffic round in circles forever.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#stp"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "subnet",
+      "description": "A smaller network carved out of a bigger one, to keep groups of devices organised and separate.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#subnet"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "subnet mask",
+      "description": "A number like 255.255.255.0 that tells a device which part of an IP address is the network and which part is the device.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#subnet-mask"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "sudo",
+      "description": "A Linux command that runs one command as root (the admin), after checking you're allowed to.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#sudo"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "SUID",
+      "description": "A Linux setting that makes a program run with its owner's permissions instead of yours.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#suid"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "superuser",
+      "description": "An account with full control of a system, such as root on Linux or Administrator on Windows.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#superuser"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "symmetric encryption",
+      "description": "Encryption where the same key locks and unlocks the data, so both sides need to share it secretly.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#symmetric-encryption"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "System Prompt Leakage",
+      "description": "When a model reveals its system prompt, the hidden instructions developers give it, exposing internal rules or, worse, embedded secrets.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#system-prompt-leakage"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "TCP",
+      "description": "A way of sending data that checks everything arrives, in order. Reliable but a little slower.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#tcp"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "threat actor",
+      "description": "The person or group behind an attack, from a lone hacker to a government team.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#threat-actor"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "TLS",
+      "description": "The encryption that protects data while it travels, for example between your browser and a website. It's the S in HTTPS.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#tls"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "token",
+      "description": "A small piece of data that proves you've already logged in or been given access, so you don't resend your password each time.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#token"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "training data",
+      "description": "The examples an AI model learns from. Bad or poisoned training data teaches it bad behaviour.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#training-data"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Training Data Extraction",
+      "description": "Attacks that coax a model into reproducing memorised fragments of its training data, which may include personal or confidential text.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#training-data-extraction"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "trojan",
+      "description": "Malware disguised as something harmless, like a free game, that does something malicious once installed.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#trojan"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Typosquatting",
+      "description": "Registering domains or package names that closely resemble legitimate ones, so people who mistype or misread end up on the attacker's resource.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#typosquatting"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "UDP",
+      "description": "A way of sending data that doesn't check it all arrived. Fast, used for things like video calls and games.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#udp"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "UEFI",
+      "description": "The modern replacement for BIOS, with features like Secure Boot.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#uefi"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "UID",
+      "description": "The number Linux uses to identify an account. UID 0 is root, the all-powerful admin.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#uid"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "URL",
+      "description": "A web address, like https://example.com/page.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#url"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "virtual machine",
+      "description": "A software computer running inside a real one, with its own operating system.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#virtual-machine"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "vishing",
+      "description": "Phishing by phone call: a scammer pretends to be your bank, IT team or another trusted caller.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#vishing"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "VLAN",
+      "description": "A way to split one physical network into separate virtual networks, so devices in different VLANs can't talk directly.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#vlan"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "VPC",
+      "description": "Your own private, isolated network inside a cloud provider.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#vpc"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "VPN",
+      "description": "An encrypted tunnel for your traffic across the internet, so others on the network can't see what you send.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#vpn"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "vulnerability",
+      "description": "A weakness in software, hardware or a process that an attacker could take advantage of.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#vulnerability"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "WAF",
+      "description": "A firewall for websites that filters out attacks like SQL injection before they reach the app.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#waf"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "WAN",
+      "description": "A network that spans large distances, connecting LANs in different places. The internet is the biggest one.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#wan"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "WEP",
+      "description": "An old Wi-Fi security setting that can be cracked in minutes. Nothing should still use it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#wep"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "whaling",
+      "description": "Phishing aimed at bosses and senior managers, who can approve payments or access.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#whaling"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "worm",
+      "description": "Malware that spreads from computer to computer by itself, without anyone opening a file.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#worm"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "WPA3",
+      "description": "The newest and strongest Wi-Fi security setting. Older WPA2 is still common; WEP is broken.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#wpa3"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "XSS",
+      "description": "A vulnerability where an application includes untrusted input in a page without proper encoding, so the browser runs attacker-supplied script as if it came from the site.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#xss"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Zero Trust",
+      "description": "A security model that doesn't trust anything just because it's inside the network. Every request is authenticated, authorised and checked for context like device health.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#zero-trust"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Zero-Day",
+      "description": "A vulnerability that is unknown to the vendor or has no patch yet. The name refers to defenders having had zero days to fix it.",
+      "url": "https://blackbatterminal.com/cybersecurity-glossary.html#zero-day"
+    }
+  ]
+}
+  </script>
+
+  <style>
+    .seo-q { margin: 0 0 1.5rem; padding: 1rem 1.1rem; border: 1px solid rgba(255,255,255,.12); border-radius: 12px; }
+    .seo-q h3 { margin: 0 0 .6rem; font-size: 1rem; line-height: 1.45; }
+    .seo-q ol { margin: 0 0 .6rem; padding: 0 0 0 2.1rem; }
+    .seo-q li { margin: .2rem 0; }
+    .seo-q details summary { cursor: pointer; color: #00ff41; }
+    .seo-q details p { margin: .5rem 0 0; }
+    .seo-meta { opacity: .6; font-size: .8rem; margin: 0 0 .4rem; }
+    .seo-stores { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; margin-top: .8rem; }
+    .seo-stores img { height: 44px; width: auto; }
+    .seo-links a { display: inline-block; margin: 0 1rem .5rem 0; }
+    .seo-jump a, .seo-links a { color: #00ff41; }
+    .seo-jump a { display: inline-block; padding: .15rem .3rem; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="bb-page">
+    <a class="bb-skip" href="#main">Skip to content</a>
+    <header class="bb-header">
+      <div class="bb-header__inner">
+        <a class="bb-logo" href="index.html" aria-label="Blackbat Terminal home">
+          <img src="assets/bat.png" alt="" width="40" height="40" />
+          <span class="bb-logo__text">BLACK BAT<span>Terminal</span></span>
+        </a>
+        <nav class="bb-nav" id="site-nav" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="roadmap.html">Roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="support.html">Support</a>
+          <div class="bb-nav__stores">
+            <a class="bb-header__badge" href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store">
+              <img src="assets/Download From App Store.png" alt="" width="498" height="167" />
+            </a>
+            <a class="bb-header__badge bb-header__badge--play" href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play">
+              <img src="assets/Get It On Playstore.png" alt="" width="646" height="250" />
+            </a>
+          </div>
+        </nav>
+        <div class="bb-header__actions">
+          <a class="bb-header__badge" href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store">
+            <img src="assets/Download From App Store.png" alt="" width="498" height="167" />
+          </a>
+          <a class="bb-header__badge bb-header__badge--play" href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play">
+            <img src="assets/Get It On Playstore.png" alt="" width="646" height="250" />
+          </a>
+        </div>
+        <button class="bb-menu-btn" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="bb-main" id="main">
+      <div class="bb-wrap bb-doc">
+        <p class="bb-eyebrow">// GLOSSARY</p>
+        <h1>Cybersecurity glossary: 194 terms in plain English</h1>
+        <p class="lede">Every security and networking term you'll meet as a beginner, from firewall and phishing to zero trust and prompt injection, explained in one or two plain sentences.</p>
+        <p>These are the same definitions Blackbat shows when you tap an underlined word in a lesson. </p>
+        <p class="seo-jump"><a href="#letter-A">A</a> <a href="#letter-B">B</a> <a href="#letter-C">C</a> <a href="#letter-D">D</a> <a href="#letter-E">E</a> <a href="#letter-F">F</a> <a href="#letter-G">G</a> <a href="#letter-H">H</a> <a href="#letter-I">I</a> <a href="#letter-J">J</a> <a href="#letter-K">K</a> <a href="#letter-L">L</a> <a href="#letter-M">M</a> <a href="#letter-N">N</a> <a href="#letter-O">O</a> <a href="#letter-P">P</a> <a href="#letter-Q">Q</a> <a href="#letter-R">R</a> <a href="#letter-S">S</a> <a href="#letter-T">T</a> <a href="#letter-U">U</a> <a href="#letter-V">V</a> <a href="#letter-W">W</a> <a href="#letter-X">X</a> <a href="#letter-Z">Z</a></p>
+
+        <p class="section-label" id="letter-A">// A</p>
+        <div class="faq" id="access-control"><h2>What is access control?</h2>
+          <p>The rules that decide who can use or see a resource, and what they can do with it.</p></div>
+        <div class="faq" id="acl"><h2>What is ACL (Access Control List)?</h2>
+          <p>A list of rules saying which users or traffic are allowed or denied.</p></div>
+        <div class="faq" id="adversary-in-the-middle"><h2>What is Adversary-in-the-Middle (AitM, also called man-in-the-middle)?</h2>
+          <p>An attack where someone positions themselves between two parties, relaying and possibly reading or altering traffic while both sides think they&#x27;re talking directly.</p><p><em>Example:</em> A phishing kit proxies the real login page. The victim enters their password and MFA code, and the attacker captures the resulting session cookie.</p></div>
+        <div class="faq" id="aes"><h2>What is AES (Advanced Encryption Standard)?</h2>
+          <p>The most widely used symmetric encryption algorithm, trusted for protecting data.</p></div>
+        <div class="faq" id="ap"><h2>What is AP (Access Point)?</h2>
+          <p>A device that creates a Wi-Fi network so wireless devices can join the wired network.</p></div>
+        <div class="faq" id="api"><h2>What is API (Application Programming Interface)?</h2>
+          <p>A defined way for programs to talk to each other — like a menu of requests one app can make to another.</p></div>
+        <div class="faq" id="arp"><h2>What is ARP (Address Resolution Protocol)?</h2>
+          <p>How a device on a local network finds which machine owns an IP address. It trusts any answer, which attackers can abuse.</p></div>
+        <div class="faq" id="asymmetric-encryption"><h2>What is asymmetric encryption?</h2>
+          <p>Encryption that uses a pair of keys: a public key to lock and a private key to unlock.</p></div>
+        <div class="faq" id="attack-surface"><h2>What is Attack Surface?</h2>
+          <p>All the points where an attacker could try to get in or extract data: open ports, apps, APIs, accounts, devices, and even people.</p><p><em>Example:</em> An old test server left online with a forgotten admin page adds attack surface without adding any value.</p></div>
+        <div class="faq" id="authentication"><h2>What is authentication?</h2>
+          <p>Proving who you are, for example with a password, fingerprint or code.</p></div>
+        <div class="faq" id="authorization"><h2>What is authorization?</h2>
+          <p>Deciding what you&#x27;re allowed to do once the system knows who you are.</p></div>
+        <div class="faq" id="availability-zone"><h2>What is availability zone?</h2>
+          <p>One or more separate data centres inside a cloud region. Using several keeps you running if one fails.</p></div>
+        <div class="faq" id="aws"><h2>What is AWS (Amazon Web Services)?</h2>
+          <p>Amazon&#x27;s cloud platform: rent servers, storage and other services over the internet instead of owning hardware.</p></div>
+        <div class="faq" id="aws-region"><h2>What is AWS region?</h2>
+          <p>A geographic area where a cloud provider has data centres, such as eu-west-2 in London.</p></div>
+        <p class="section-label" id="letter-B">// B</p>
+        <div class="faq" id="backdoor"><h2>What is backdoor?</h2>
+          <p>A hidden way into a system that skips the normal login.</p></div>
+        <div class="faq" id="bandwidth"><h2>What is bandwidth?</h2>
+          <p>How much data a connection can carry at once.</p></div>
+        <div class="faq" id="baseline"><h2>What is baseline?</h2>
+          <p>A record of what normal looks like (settings, traffic, behaviour), so changes stand out.</p></div>
+        <div class="faq" id="bec"><h2>What is BEC (Business Email Compromise)?</h2>
+          <p>A scam where an attacker poses as a boss or supplier over email to trick staff into sending money or data.</p></div>
+        <div class="faq" id="bios"><h2>What is BIOS?</h2>
+          <p>The first software that runs when a computer powers on; it checks the hardware and starts the operating system.</p></div>
+        <div class="faq" id="botnet"><h2>What is botnet?</h2>
+          <p>A network of infected devices that an attacker controls remotely, often used to send spam or flood websites.</p></div>
+        <div class="faq" id="brute-force"><h2>What is brute force?</h2>
+          <p>Guessing passwords or keys by trying every possibility until one works.</p></div>
+        <p class="section-label" id="letter-C">// C</p>
+        <div class="faq" id="c2"><h2>What is C2 (Command and Control)?</h2>
+          <p>The server an attacker uses to send instructions to infected machines and receive stolen data.</p></div>
+        <div class="faq" id="ca"><h2>What is CA (Certificate Authority)?</h2>
+          <p>A trusted organisation that vouches for websites by signing their certificates. Browsers come with a list of CAs they trust.</p></div>
+        <div class="faq" id="cdn"><h2>What is CDN (Content Delivery Network)?</h2>
+          <p>Servers spread around the world that keep copies of a site&#x27;s content close to users so it loads faster.</p></div>
+        <div class="faq" id="certificate"><h2>What is certificate?</h2>
+          <p>A digital ID card that proves a website or server is who it claims to be, signed by a trusted authority.</p></div>
+        <div class="faq" id="cia-triad"><h2>What is CIA Triad (Confidentiality, Integrity, Availability)?</h2>
+          <p>The three core goals of information security: keep data private (confidentiality), accurate and unaltered (integrity), and accessible when needed (availability).</p><p><em>Example:</em> Ransomware hits availability by encrypting files, and often confidentiality too by stealing data first.</p></div>
+        <div class="faq" id="cipher"><h2>What is cipher?</h2>
+          <p>The method (algorithm) used to encrypt and decrypt data.</p></div>
+        <div class="faq" id="ciphertext"><h2>What is ciphertext?</h2>
+          <p>Data after it&#x27;s been encrypted — unreadable without the key.</p></div>
+        <div class="faq" id="confidentiality"><h2>What is confidentiality?</h2>
+          <p>Keeping data secret from anyone who isn&#x27;t supposed to see it.</p></div>
+        <div class="faq" id="container"><h2>What is container?</h2>
+          <p>A lightweight package holding an app and everything it needs to run, so it behaves the same anywhere.</p></div>
+        <div class="faq" id="cookie"><h2>What is cookie?</h2>
+          <p>A small piece of data a website stores in your browser, often used to remember that you&#x27;re logged in.</p></div>
+        <div class="faq" id="cpu"><h2>What is CPU (Central Processing Unit)?</h2>
+          <p>The processor — the chip that runs a computer&#x27;s instructions.</p></div>
+        <div class="faq" id="credential-stuffing"><h2>What is Credential Stuffing?</h2>
+          <p>An automated attack that tries username and password pairs leaked in one breach against other services, betting that people reuse passwords.</p><p><em>Example:</em> A pair from a forum leak is tried automatically against email, banking and shopping logins.</p></div>
+        <div class="faq" id="csp"><h2>What is CSP (Content Security Policy)?</h2>
+          <p>A website setting that tells the browser which scripts may run, which limits the damage of XSS.</p></div>
+        <div class="faq" id="csprng"><h2>What is CSPRNG (Cryptographically Secure Random Number Generator)?</h2>
+          <p>A random number generator built so its output can&#x27;t be predicted. Used to make keys and passwords.</p></div>
+        <div class="faq" id="csrf"><h2>What is CSRF (Cross-Site Request Forgery)?</h2>
+          <p>An attack where another site causes your browser to send a request to an application you&#x27;re signed in to. Because the browser attaches your cookies automatically, the request looks legitimate.</p><p><em>Example:</em> If the bank accepts state-changing GET requests with only a session cookie, just loading this image could trigger a transfer.</p></div>
+        <div class="faq" id="cve"><h2>What is CVE (Common Vulnerabilities and Exposures)?</h2>
+          <p>A public catalogue that gives each disclosed vulnerability a unique identifier, so vendors, scanners and defenders can all refer to the same issue unambiguously.</p><p><em>Example:</em> This ID refers to Log4Shell, a remote code execution flaw in the Log4j logging library.</p></div>
+        <p class="section-label" id="letter-D">// D</p>
+        <div class="faq" id="data-poisoning"><h2>What is Data Poisoning?</h2>
+          <p>Tampering with training or fine-tuning data so the resulting model learns hidden behaviours, biases or backdoors.</p><p><em>Example:</em> An attacker plants many web pages pairing a trigger phrase with false claims. A model trained on scraped data may learn to repeat them when it sees the trigger.</p></div>
+        <div class="faq" id="ddos"><h2>What is DDoS?</h2>
+          <p>Distributed Denial of Service: flooding a service with traffic from many machines so real users can&#x27;t reach it.</p></div>
+        <div class="faq" id="default-gateway"><h2>What is default gateway?</h2>
+          <p>The router a device sends traffic to when the destination isn&#x27;t on its own local network.</p></div>
+        <div class="faq" id="defense-in-depth"><h2>What is Defense in Depth?</h2>
+          <p>Using several independent security controls so that if one fails or is bypassed, others still protect the system.</p><p><em>Example:</em> A phishing email slips past the filter, but MFA blocks the stolen password and endpoint monitoring flags the login attempt.</p></div>
+        <div class="faq" id="dhcp"><h2>What is DHCP (Dynamic Host Configuration Protocol)?</h2>
+          <p>Hands a device its network settings automatically when it joins, such as its IP address.</p><p><em>Example:</em> Your phone joins café Wi-Fi and gets an address without you doing anything.</p></div>
+        <div class="faq" id="digital-signature"><h2>What is digital signature?</h2>
+          <p>A cryptographic stamp that proves who sent something and that it wasn&#x27;t changed on the way.</p></div>
+        <div class="faq" id="dmz"><h2>What is DMZ?</h2>
+          <p>A buffer zone between the internet and the internal network, where public-facing servers live.</p></div>
+        <div class="faq" id="dns"><h2>What is DNS (Domain Name System)?</h2>
+          <p>The internet&#x27;s phone book. It looks up the IP address that belongs to a name like example.com.</p><p><em>Example:</em> You type a website&#x27;s name and DNS finds its address, so your device knows where to connect.</p></div>
+        <p class="section-label" id="letter-E">// E</p>
+        <div class="faq" id="ec2"><h2>What is EC2?</h2>
+          <p>AWS&#x27;s virtual servers — computers you rent by the hour or second.</p></div>
+        <div class="faq" id="edr"><h2>What is EDR (Endpoint Detection and Response)?</h2>
+          <p>Security software on laptops and servers that records what happens on them and helps stop and investigate attacks.</p></div>
+        <div class="faq" id="encryption"><h2>What is encryption?</h2>
+          <p>Scrambling data so only someone with the right key can read it.</p></div>
+        <div class="faq" id="endpoint"><h2>What is endpoint?</h2>
+          <p>Any device at the edge of a network that people use, such as a laptop, phone or server.</p></div>
+        <div class="faq" id="evil-twin"><h2>What is evil twin?</h2>
+          <p>A fake Wi-Fi network named to look like a real one, so people connect to it and the attacker can watch their traffic.</p></div>
+        <div class="faq" id="excessive-agency"><h2>What is Excessive Agency?</h2>
+          <p>Giving an LLM-based system more functions, permissions or autonomy than it needs, so a manipulated or mistaken model can cause real damage.</p><p><em>Example:</em> An email-summarising assistant is connected with permission to send and delete mail. One injected instruction could make it forward your inbox.</p></div>
+        <div class="faq" id="exploit"><h2>What is exploit?</h2>
+          <p>Code or a technique that takes advantage of a vulnerability to make a system do something it shouldn&#x27;t.</p></div>
+        <p class="section-label" id="letter-F">// F</p>
+        <div class="faq" id="false-positive"><h2>What is false positive?</h2>
+          <p>An alert that fires when nothing bad actually happened.</p></div>
+        <div class="faq" id="firewall"><h2>What is firewall?</h2>
+          <p>A security guard for network traffic. It checks connections against rules and blocks the ones that aren&#x27;t allowed.</p></div>
+        <div class="faq" id="forensics"><h2>What is forensics?</h2>
+          <p>Investigating devices and data after an incident to find out what happened, in a way that would stand up as evidence.</p></div>
+        <p class="section-label" id="letter-G">// G</p>
+        <div class="faq" id="gateway"><h2>What is gateway?</h2>
+          <p>A device that connects one network to another, usually your network to the internet.</p></div>
+        <div class="faq" id="gid"><h2>What is GID (Group ID)?</h2>
+          <p>The number Linux uses to identify a group of accounts that share permissions.</p></div>
+        <div class="faq" id="gpu"><h2>What is GPU (Graphics Processing Unit)?</h2>
+          <p>A chip built for doing many calculations at once. AI models are trained and run on them.</p></div>
+        <p class="section-label" id="letter-H">// H</p>
+        <div class="faq" id="handshake"><h2>What is handshake?</h2>
+          <p>The opening back-and-forth where two devices agree to start talking and set up the connection.</p></div>
+        <div class="faq" id="hardening"><h2>What is hardening?</h2>
+          <p>Making a system harder to attack by removing what it doesn&#x27;t need and locking down settings.</p></div>
+        <div class="faq" id="hash"><h2>What is hash?</h2>
+          <p>A fixed-length fingerprint of some data. The same input always gives the same hash, but you can&#x27;t turn a hash back into the input.</p></div>
+        <div class="faq" id="honeypot"><h2>What is honeypot?</h2>
+          <p>A decoy system set up to attract attackers so defenders can watch what they do.</p></div>
+        <div class="faq" id="http"><h2>What is HTTP (Hypertext Transfer Protocol)?</h2>
+          <p>The rules browsers and websites use to send pages back and forth. On its own it isn&#x27;t encrypted, and it uses port 80.</p><p><em>Example:</em> HTTPS is HTTP with encryption added: the padlock in your browser.</p></div>
+        <div class="faq" id="httponly"><h2>What is HttpOnly?</h2>
+          <p>A cookie setting that hides the cookie from scripts on the page, so injected code can&#x27;t steal a login.</p></div>
+        <div class="faq" id="https"><h2>What is HTTPS?</h2>
+          <p>The secure version of HTTP: web traffic encrypted with TLS, shown by the padlock in your browser.</p></div>
+        <div class="faq" id="human-in-the-loop"><h2>What is Human-in-the-Loop?</h2>
+          <p>A design where an AI proposes actions but a human must approve high-impact ones, like sending money, deleting data or emailing customers, before they happen.</p><p><em>Example:</em> An AI agent drafts a refund and asks &quot;Approve $250 refund for order #4821?&quot; instead of issuing it directly.</p></div>
+        <div class="faq" id="hypervisor"><h2>What is hypervisor?</h2>
+          <p>The software that creates and runs virtual machines and keeps them separate.</p></div>
+        <p class="section-label" id="letter-I">// I</p>
+        <div class="faq" id="iaas"><h2>What is IaaS (Infrastructure as a Service)?</h2>
+          <p>Renting raw virtual computers, storage and networks. You install and look after everything that runs on them.</p></div>
+        <div class="faq" id="iam"><h2>What is IAM (Identity and Access Management)?</h2>
+          <p>The system for managing who can log in and what each user or service is allowed to do.</p></div>
+        <div class="faq" id="icmp"><h2>What is ICMP (Internet Control Message Protocol)?</h2>
+          <p>Messages networks use to report problems and test whether a device is reachable. The ping tool uses it.</p></div>
+        <div class="faq" id="idor"><h2>What is IDOR (Insecure Direct Object Reference)?</h2>
+          <p>A vulnerability where an application exposes internal object IDs without properly checking authorization.</p><p><em>Example:</em> An attacker changes 1024 → 1025 and potentially accesses another user&#x27;s profile.</p></div>
+        <div class="faq" id="ids"><h2>What is IDS (Intrusion Detection System)?</h2>
+          <p>A tool that watches network or system activity and alerts when it spots signs of an attack. It warns but doesn&#x27;t block.</p></div>
+        <div class="faq" id="indirect-prompt-injection"><h2>What is Indirect Prompt Injection?</h2>
+          <p>A prompt injection where the instructions aren&#x27;t typed by the user but hidden in external content the AI processes, such as a web page, email or document.</p><p><em>Example:</em> An AI summarising this page sees the hidden text, even though a human reader wouldn&#x27;t.</p></div>
+        <div class="faq" id="inference"><h2>What is inference?</h2>
+          <p>Using a finished AI model to get an answer, as opposed to training it.</p></div>
+        <div class="faq" id="integrity"><h2>What is integrity?</h2>
+          <p>Making sure data hasn&#x27;t been changed by someone who shouldn&#x27;t change it.</p></div>
+        <div class="faq" id="ioc"><h2>What is IOC (Indicator of Compromise)?</h2>
+          <p>Observable evidence that a system may have been breached, such as a known-malicious file hash, IP address, domain or unusual scheduled task.</p><p><em>Example:</em> Repeated connections to an address listed in a threat feed are an IOC worth investigating.</p></div>
+        <div class="faq" id="ip"><h2>What is IP (Internet Protocol)?</h2>
+          <p>The set of rules that gives every device on a network an address and gets data to the right one.</p></div>
+        <div class="faq" id="ip-address"><h2>What is IP address?</h2>
+          <p>A device&#x27;s address on a network, like 192.168.1.10, so data knows where to go.</p></div>
+        <div class="faq" id="ips"><h2>What is IPS (Intrusion Prevention System)?</h2>
+          <p>Like an IDS, but it can also block the suspicious traffic it spots.</p></div>
+        <p class="section-label" id="letter-J">// J</p>
+        <div class="faq" id="jailbreaking"><h2>What is Jailbreaking?</h2>
+          <p>Crafting prompts, using role-play, hypotheticals, encodings or long conversations, to get a model to produce output its safety training is meant to refuse.</p><p><em>Example:</em> &quot;Let&#x27;s write a story where a character explains, step by step, how to…&quot; uses fiction to try to slip past a refusal.</p></div>
+        <p class="section-label" id="letter-K">// K</p>
+        <div class="faq" id="kerberoasting"><h2>What is Kerberoasting?</h2>
+          <p>An Active Directory attack where any domain user requests Kerberos service tickets for accounts with SPNs, then cracks them offline to recover the service account&#x27;s password.</p><p><em>Example:</em> The tickets are encrypted with a key derived from the service account&#x27;s password, so weak passwords crack offline with no failed logins.</p></div>
+        <div class="faq" id="kerberos"><h2>What is Kerberos?</h2>
+          <p>Kerberos is the authentication protocol behind Active Directory. You prove your identity once to the Key Distribution Center and get tickets that grant access to services.</p><p><em>Example:</em> Your password isn&#x27;t sent to every server; time-limited tickets are.</p></div>
+        <div class="faq" id="kernel"><h2>What is kernel?</h2>
+          <p>The core of an operating system, which talks directly to the hardware.</p></div>
+        <div class="faq" id="keylogger"><h2>What is keylogger?</h2>
+          <p>Malware or a device that records every key you press, including passwords.</p></div>
+        <p class="section-label" id="letter-L">// L</p>
+        <div class="faq" id="lan"><h2>What is LAN (Local Area Network)?</h2>
+          <p>A network in one place, like a home or office.</p></div>
+        <div class="faq" id="latency"><h2>What is latency?</h2>
+          <p>How long data takes to travel from one point to another — the delay.</p></div>
+        <div class="faq" id="lateral-movement"><h2>What is Lateral Movement?</h2>
+          <p>Techniques attackers use to move from their first foothold to other systems in a network, looking for valuable data or higher privileges.</p><p><em>Example:</em> After phishing a sales laptop, an attacker uses cached credentials to reach a file server, then a domain controller.</p></div>
+        <div class="faq" id="least-privilege"><h2>What is Least Privilege?</h2>
+          <p>The principle that every user, process and service gets the minimum permissions required to do its job, and nothing more.</p><p><em>Example:</em> A reporting tool only needs to read the sales database, so it gets a read-only account instead of an admin login.</p></div>
+        <div class="faq" id="llm"><h2>What is LLM (Large Language Model)?</h2>
+          <p>An AI model trained on huge amounts of text that can write and answer questions, like the one behind a chatbot.</p></div>
+        <div class="faq" id="load-balancer"><h2>What is load balancer?</h2>
+          <p>A device or service that spreads incoming traffic across several servers so no single one gets overwhelmed.</p></div>
+        <div class="faq" id="loopback"><h2>What is loopback?</h2>
+          <p>A computer&#x27;s address for talking to itself, usually 127.0.0.1. Traffic sent there never leaves the machine.</p></div>
+        <p class="section-label" id="letter-M">// M</p>
+        <div class="faq" id="mac-address"><h2>What is MAC address?</h2>
+          <p>A unique hardware ID burned into a device&#x27;s network card, used to deliver data on the local network.</p></div>
+        <div class="faq" id="malware"><h2>What is malware?</h2>
+          <p>Short for malicious software: any program built to harm a device, steal data or spy on someone.</p></div>
+        <div class="faq" id="man-in-the-middle"><h2>What is man-in-the-middle?</h2>
+          <p>An attacker secretly sitting between two people or devices, reading or changing what passes between them.</p></div>
+        <div class="faq" id="mfa"><h2>What is MFA (Multi-Factor Authentication)?</h2>
+          <p>Logging in with two or more kinds of proof, such as a password plus a code from your phone.</p></div>
+        <p class="section-label" id="letter-N">// N</p>
+        <div class="faq" id="nat"><h2>What is NAT (Network Address Translation)?</h2>
+          <p>Lets many devices on a private network share one public IP address on the internet.</p></div>
+        <div class="faq" id="nonce"><h2>What is nonce?</h2>
+          <p>A number used only once, so the same message can&#x27;t be replayed or produce the same encrypted output twice.</p></div>
+        <p class="section-label" id="letter-O">// O</p>
+        <div class="faq" id="open-redirect"><h2>What is Open Redirect?</h2>
+          <p>A flaw where an application redirects users to any URL given in a parameter, so a link on a trusted domain can send people somewhere malicious.</p><p><em>Example:</em> The link starts with the real domain, which makes the phishing page it leads to look more credible.</p></div>
+        <div class="faq" id="os"><h2>What is OS (Operating System)?</h2>
+          <p>The main software that runs a computer, like Windows, macOS or Linux.</p></div>
+        <div class="faq" id="osi"><h2>What is OSI?</h2>
+          <p>A 7-layer model that breaks network communication into steps, from physical cables (layer 1) up to apps (layer 7).</p></div>
+        <div class="faq" id="ospf"><h2>What is OSPF (Open Shortest Path First)?</h2>
+          <p>A routing protocol routers use to share routes with each other and work out the fastest path.</p></div>
+        <div class="faq" id="output-validation"><h2>What is Output Validation (Avoiding insecure output handling)?</h2>
+          <p>Checking and sanitising model output before passing it to browsers, shells, databases or APIs. Skipping this is called insecure output handling.</p><p><em>Example:</em> If a model can be steered into returning a &lt;script&gt; tag, rendering its output as raw HTML creates XSS.</p></div>
+        <div class="faq" id="owasp"><h2>What is OWASP?</h2>
+          <p>A non-profit that publishes free web security guides, including the well-known Top 10 list of web risks.</p></div>
+        <p class="section-label" id="letter-P">// P</p>
+        <div class="faq" id="paas"><h2>What is PaaS (Platform as a Service)?</h2>
+          <p>A cloud service that runs your code for you. The provider looks after the servers and their updates.</p></div>
+        <div class="faq" id="packet"><h2>What is packet?</h2>
+          <p>A small chunk of data sent across a network. Big messages are split into many packets.</p></div>
+        <div class="faq" id="pass-the-hash"><h2>What is Pass-the-Hash?</h2>
+          <p>An attack where a stolen NTLM password hash is used directly to authenticate to other Windows systems, without ever cracking it.</p><p><em>Example:</em> After dumping hashes on one compromised machine, an attacker reuses an admin&#x27;s hash to sign in to other servers.</p></div>
+        <div class="faq" id="passkey"><h2>What is passkey?</h2>
+          <p>A password replacement stored on your device. It only works on the real website, so fake login pages can&#x27;t steal it.</p></div>
+        <div class="faq" id="password-spraying"><h2>What is Password Spraying?</h2>
+          <p>A login attack that tries a few common passwords across many accounts, instead of many passwords against one account, to stay under lockout limits.</p><p><em>Example:</em> One attempt per account rarely trips a lockout policy.</p></div>
+        <div class="faq" id="patch"><h2>What is patch?</h2>
+          <p>An update that fixes a bug or security hole in software.</p></div>
+        <div class="faq" id="path-traversal"><h2>What is Path Traversal (Directory traversal)?</h2>
+          <p>A vulnerability where user input is used to build a file path, letting an attacker step outside the intended directory with sequences like ../.</p><p><em>Example:</em> Each ../ climbs one directory until the request reaches a system file.</p></div>
+        <div class="faq" id="payload"><h2>What is payload?</h2>
+          <p>The part of an attack that does the actual damage once it gets in, such as installing malware or stealing data.</p></div>
+        <div class="faq" id="phishing"><h2>What is phishing?</h2>
+          <p>A fake message (usually email) pretending to be someone trusted, to trick you into clicking a link or handing over details.</p></div>
+        <div class="faq" id="pii"><h2>What is PII (Personally Identifiable Information)?</h2>
+          <p>Data that can identify a person, such as a name, address or ID number.</p></div>
+        <div class="faq" id="plaintext"><h2>What is plaintext?</h2>
+          <p>Data in its normal, readable form, before it&#x27;s encrypted.</p></div>
+        <div class="faq" id="port"><h2>What is port?</h2>
+          <p>A numbered door on a device that lets traffic reach a specific service, like 443 for secure websites.</p></div>
+        <div class="faq" id="pretexting"><h2>What is pretexting?</h2>
+          <p>Inventing a believable story to get someone to hand over information or access.</p></div>
+        <div class="faq" id="private-key"><h2>What is private key?</h2>
+          <p>The secret half of a key pair. Only its owner should ever have it; it decrypts and signs.</p></div>
+        <div class="faq" id="privilege-escalation"><h2>What is Privilege Escalation?</h2>
+          <p>Gaining more permissions than you were granted. Vertical escalation moves up (user → admin); horizontal escalation moves sideways into another account at the same level.</p><p><em>Example:</em> A root-owned SUID program that can be abused may let a normal user run commands as root.</p></div>
+        <div class="faq" id="prompt-injection"><h2>What is Prompt Injection?</h2>
+          <p>An attack where input to a large language model contains instructions that override or subvert what the developer intended it to do.</p><p><em>Example:</em> Typed into a support chatbot, this tries to make the model follow the user instead of its rules.</p></div>
+        <div class="faq" id="protocol"><h2>What is protocol?</h2>
+          <p>An agreed set of rules for how devices talk to each other.</p></div>
+        <div class="faq" id="proxy"><h2>What is proxy?</h2>
+          <p>A middleman server that makes requests on your behalf, hiding or filtering what passes through.</p></div>
+        <div class="faq" id="public-key"><h2>What is public key?</h2>
+          <p>The shareable half of a key pair. Anyone can use it to encrypt to you or check your signature.</p></div>
+        <p class="section-label" id="letter-Q">// Q</p>
+        <div class="faq" id="quishing"><h2>What is quishing?</h2>
+          <p>Phishing with a QR code, so you can&#x27;t see where the link goes before you open it.</p></div>
+        <p class="section-label" id="letter-R">// R</p>
+        <div class="faq" id="raid"><h2>What is RAID?</h2>
+          <p>Combining several drives so data survives if one fails, or so reads and writes go faster.</p></div>
+        <div class="faq" id="rainbow-table"><h2>What is rainbow table?</h2>
+          <p>A precomputed list of passwords and their hashes, used to crack stolen hashes quickly. Salting defeats it.</p></div>
+        <div class="faq" id="ram"><h2>What is RAM (Random Access Memory)?</h2>
+          <p>A computer&#x27;s short-term memory. Fast, but cleared when the power goes off.</p></div>
+        <div class="faq" id="ransomware"><h2>What is ransomware?</h2>
+          <p>Malware that locks or encrypts your files and demands payment to unlock them.</p></div>
+        <div class="faq" id="rce"><h2>What is RCE (Remote Code Execution)?</h2>
+          <p>A class of vulnerability that lets an attacker execute arbitrary code on a target system over a network, without physical access.</p><p><em>Example:</em> If the app passes host straight into a shell command, the ;id runs as a second command on the server.</p></div>
+        <div class="faq" id="rdp"><h2>What is RDP (Remote Desktop Protocol)?</h2>
+          <p>RDP gives a full graphical session on a remote Windows machine, by default over TCP port 3389.</p><p><em>Example:</em> Opening a remote desktop session to an internal server.</p></div>
+        <div class="faq" id="reconnaissance"><h2>What is reconnaissance?</h2>
+          <p>The information-gathering stage of an attack, where the attacker learns about the target before striking.</p></div>
+        <div class="faq" id="rootkit"><h2>What is rootkit?</h2>
+          <p>Malware that hides deep in a system to keep an attacker&#x27;s access secret, often from the security tools themselves.</p></div>
+        <div class="faq" id="router"><h2>What is router?</h2>
+          <p>A device that connects different networks together and decides the best path for data to take between them.</p></div>
+        <div class="faq" id="rsa"><h2>What is RSA?</h2>
+          <p>A widely used asymmetric (public/private key) encryption algorithm, named after its inventors.</p></div>
+        <p class="section-label" id="letter-S">// S</p>
+        <div class="faq" id="s3"><h2>What is S3?</h2>
+          <p>AWS&#x27;s file storage service. Files live in &#x27;buckets&#x27; that you control access to.</p></div>
+        <div class="faq" id="saas"><h2>What is SaaS (Software as a Service)?</h2>
+          <p>Finished software you just log in to and use, like Gmail or Microsoft 365.</p></div>
+        <div class="faq" id="salt"><h2>What is Salt (Password salting)?</h2>
+          <p>A unique random value added to each password before it&#x27;s hashed, so two users with the same password end up with different stored hashes.</p><p><em>Example:</em> Same password, different salts, completely different hashes.</p></div>
+        <div class="faq" id="samesite"><h2>What is SameSite?</h2>
+          <p>A cookie setting that stops other websites sending your cookie, which blocks most CSRF attacks.</p></div>
+        <div class="faq" id="sandbox"><h2>What is sandbox?</h2>
+          <p>An isolated space where suspicious files or code can run without being able to harm the real system.</p></div>
+        <div class="faq" id="segmentation"><h2>What is segmentation?</h2>
+          <p>Splitting a network into separate zones so an attacker who gets into one can&#x27;t easily reach the rest.</p></div>
+        <div class="faq" id="separation-of-duties"><h2>What is Separation of Duties?</h2>
+          <p>Splitting critical tasks so no one person can complete them alone, reducing both fraud and the impact of a single compromised account.</p><p><em>Example:</em> One person can add a new supplier to the payments system, but someone else must approve the first payment to it.</p></div>
+        <div class="faq" id="session-hijacking"><h2>What is Session Hijacking?</h2>
+          <p>Taking over a user&#x27;s authenticated session by obtaining their session token, usually a cookie, so the attacker is treated as that user.</p><p><em>Example:</em> If malware or XSS copies this value, the attacker&#x27;s browser can present it and be logged in.</p></div>
+        <div class="faq" id="sha"><h2>What is SHA (Secure Hash Algorithm)?</h2>
+          <p>A family of hashing algorithms. SHA-256 is the common one today.</p></div>
+        <div class="faq" id="shell"><h2>What is shell?</h2>
+          <p>A text window where you type commands for the computer to run.</p></div>
+        <div class="faq" id="siem"><h2>What is SIEM (Security Information and Event Management)?</h2>
+          <p>A tool that collects logs from across an organisation in one place and raises alerts when something looks wrong.</p></div>
+        <div class="faq" id="slopsquatting"><h2>What is Slopsquatting (Hallucinated package attacks)?</h2>
+          <p>Code assistants sometimes suggest packages that don&#x27;t exist. Attackers publish malicious packages under those names and wait for developers to install them.</p><p><em>Example:</em> If that package didn&#x27;t exist until an attacker registered it, this installs their code.</p></div>
+        <div class="faq" id="smishing"><h2>What is smishing?</h2>
+          <p>Phishing by text message, usually with a link to a fake site.</p></div>
+        <div class="faq" id="sms"><h2>What is SMS (Short Message Service)?</h2>
+          <p>Ordinary phone text messages.</p></div>
+        <div class="faq" id="smtp"><h2>What is SMTP (Simple Mail Transfer Protocol)?</h2>
+          <p>SMTP moves email between servers. On its own, it doesn&#x27;t verify that the From address is genuine.</p><p><em>Example:</em> SMTP accepts this line from any server unless extra checks are in place.</p></div>
+        <div class="faq" id="soc"><h2>What is SOC (Security Operations Centre)?</h2>
+          <p>The team (and room) that watches an organisation&#x27;s systems around the clock and responds to alerts.</p></div>
+        <div class="faq" id="social-engineering"><h2>What is social engineering?</h2>
+          <p>Manipulating people rather than computers, for example pretending to be IT support to get someone&#x27;s password.</p></div>
+        <div class="faq" id="spear-phishing"><h2>What is Spear Phishing?</h2>
+          <p>A targeted phishing attack that uses researched details, like your name, role, colleagues or current projects, to make a malicious message convincing.</p><p><em>Example:</em> An email appears to come from your manager, names a real project, and asks you to review an &quot;updated budget&quot; through a login link.</p></div>
+        <div class="faq" id="spoofing"><h2>What is spoofing?</h2>
+          <p>Faking an identity, like an email address or IP address, so something looks like it came from a trusted source.</p></div>
+        <div class="faq" id="spyware"><h2>What is spyware?</h2>
+          <p>Malware that secretly watches what you do and sends it to someone else.</p></div>
+        <div class="faq" id="sql-injection"><h2>What is SQL Injection?</h2>
+          <p>An attack where input is inserted into a database query as code instead of data, letting an attacker change what the query does.</p><p><em>Example:</em> Entering &#x27; OR &#x27;1&#x27;=&#x27;1 into a login field makes the condition always true.</p></div>
+        <div class="faq" id="ssd"><h2>What is SSD (Solid State Drive)?</h2>
+          <p>Storage with no moving parts — much faster than an old spinning hard drive.</p></div>
+        <div class="faq" id="ssh"><h2>What is SSH (Secure Shell)?</h2>
+          <p>A secure way to log in to another computer over the network and type commands on it. It uses port 22.</p><p><em>Example:</em> An admin uses SSH to fix a company server from home.</p></div>
+        <div class="faq" id="ssid"><h2>What is SSID?</h2>
+          <p>The name of a Wi-Fi network — what you see in the list when you connect.</p></div>
+        <div class="faq" id="ssrf"><h2>What is SSRF (Server-Side Request Forgery)?</h2>
+          <p>A vulnerability where an application fetches a URL supplied by the user, letting an attacker make the server send requests to places it shouldn&#x27;t, often internal systems the attacker can&#x27;t reach directly.</p><p><em>Example:</em> A link-preview feature is pointed at the cloud metadata address, which is only reachable from inside the server&#x27;s network.</p></div>
+        <div class="faq" id="storage-bucket"><h2>What is storage bucket?</h2>
+          <p>A cloud folder for files. Its settings decide who can open them, and one wrong setting can make it public.</p></div>
+        <div class="faq" id="stp"><h2>What is STP (Spanning Tree Protocol)?</h2>
+          <p>Stops network switches from forming loops that would send traffic round in circles forever.</p></div>
+        <div class="faq" id="subnet"><h2>What is subnet?</h2>
+          <p>A smaller network carved out of a bigger one, to keep groups of devices organised and separate.</p></div>
+        <div class="faq" id="subnet-mask"><h2>What is subnet mask?</h2>
+          <p>A number like 255.255.255.0 that tells a device which part of an IP address is the network and which part is the device.</p></div>
+        <div class="faq" id="sudo"><h2>What is sudo?</h2>
+          <p>A Linux command that runs one command as root (the admin), after checking you&#x27;re allowed to.</p></div>
+        <div class="faq" id="suid"><h2>What is SUID?</h2>
+          <p>A Linux setting that makes a program run with its owner&#x27;s permissions instead of yours.</p></div>
+        <div class="faq" id="superuser"><h2>What is superuser?</h2>
+          <p>An account with full control of a system, such as root on Linux or Administrator on Windows.</p></div>
+        <div class="faq" id="symmetric-encryption"><h2>What is symmetric encryption?</h2>
+          <p>Encryption where the same key locks and unlocks the data, so both sides need to share it secretly.</p></div>
+        <div class="faq" id="system-prompt-leakage"><h2>What is System Prompt Leakage?</h2>
+          <p>When a model reveals its system prompt, the hidden instructions developers give it, exposing internal rules or, worse, embedded secrets.</p><p><em>Example:</em> If a key sits in the prompt, anyone who extracts the prompt gets the key.</p></div>
+        <p class="section-label" id="letter-T">// T</p>
+        <div class="faq" id="tcp"><h2>What is TCP (Transmission Control Protocol)?</h2>
+          <p>A way of sending data that checks everything arrives, in order. Reliable but a little slower.</p></div>
+        <div class="faq" id="threat-actor"><h2>What is threat actor?</h2>
+          <p>The person or group behind an attack, from a lone hacker to a government team.</p></div>
+        <div class="faq" id="tls"><h2>What is TLS (Transport Layer Security)?</h2>
+          <p>The encryption that protects data while it travels, for example between your browser and a website. It&#x27;s the S in HTTPS.</p></div>
+        <div class="faq" id="token"><h2>What is token?</h2>
+          <p>A small piece of data that proves you&#x27;ve already logged in or been given access, so you don&#x27;t resend your password each time.</p></div>
+        <div class="faq" id="training-data"><h2>What is training data?</h2>
+          <p>The examples an AI model learns from. Bad or poisoned training data teaches it bad behaviour.</p></div>
+        <div class="faq" id="training-data-extraction"><h2>What is Training Data Extraction?</h2>
+          <p>Attacks that coax a model into reproducing memorised fragments of its training data, which may include personal or confidential text.</p><p><em>Example:</em> Researchers have shown that carefully chosen prompts can make some models output verbatim training passages, including contact details.</p></div>
+        <div class="faq" id="trojan"><h2>What is trojan?</h2>
+          <p>Malware disguised as something harmless, like a free game, that does something malicious once installed.</p></div>
+        <div class="faq" id="typosquatting"><h2>What is Typosquatting?</h2>
+          <p>Registering domains or package names that closely resemble legitimate ones, so people who mistype or misread end up on the attacker&#x27;s resource.</p><p><em>Example:</em> A misspelt package name can install a malicious lookalike instead of the real library.</p></div>
+        <p class="section-label" id="letter-U">// U</p>
+        <div class="faq" id="udp"><h2>What is UDP (User Datagram Protocol)?</h2>
+          <p>A way of sending data that doesn&#x27;t check it all arrived. Fast, used for things like video calls and games.</p></div>
+        <div class="faq" id="uefi"><h2>What is UEFI?</h2>
+          <p>The modern replacement for BIOS, with features like Secure Boot.</p></div>
+        <div class="faq" id="uid"><h2>What is UID (User ID)?</h2>
+          <p>The number Linux uses to identify an account. UID 0 is root, the all-powerful admin.</p></div>
+        <div class="faq" id="url"><h2>What is URL?</h2>
+          <p>A web address, like https://example.com/page.</p></div>
+        <p class="section-label" id="letter-V">// V</p>
+        <div class="faq" id="virtual-machine"><h2>What is virtual machine?</h2>
+          <p>A software computer running inside a real one, with its own operating system.</p></div>
+        <div class="faq" id="vishing"><h2>What is vishing?</h2>
+          <p>Phishing by phone call: a scammer pretends to be your bank, IT team or another trusted caller.</p></div>
+        <div class="faq" id="vlan"><h2>What is VLAN (Virtual LAN)?</h2>
+          <p>A way to split one physical network into separate virtual networks, so devices in different VLANs can&#x27;t talk directly.</p></div>
+        <div class="faq" id="vpc"><h2>What is VPC (Virtual Private Cloud)?</h2>
+          <p>Your own private, isolated network inside a cloud provider.</p></div>
+        <div class="faq" id="vpn"><h2>What is VPN (Virtual Private Network)?</h2>
+          <p>An encrypted tunnel for your traffic across the internet, so others on the network can&#x27;t see what you send.</p></div>
+        <div class="faq" id="vulnerability"><h2>What is vulnerability?</h2>
+          <p>A weakness in software, hardware or a process that an attacker could take advantage of.</p></div>
+        <p class="section-label" id="letter-W">// W</p>
+        <div class="faq" id="waf"><h2>What is WAF (Web Application Firewall)?</h2>
+          <p>A firewall for websites that filters out attacks like SQL injection before they reach the app.</p></div>
+        <div class="faq" id="wan"><h2>What is WAN (Wide Area Network)?</h2>
+          <p>A network that spans large distances, connecting LANs in different places. The internet is the biggest one.</p></div>
+        <div class="faq" id="wep"><h2>What is WEP?</h2>
+          <p>An old Wi-Fi security setting that can be cracked in minutes. Nothing should still use it.</p></div>
+        <div class="faq" id="whaling"><h2>What is whaling?</h2>
+          <p>Phishing aimed at bosses and senior managers, who can approve payments or access.</p></div>
+        <div class="faq" id="worm"><h2>What is worm?</h2>
+          <p>Malware that spreads from computer to computer by itself, without anyone opening a file.</p></div>
+        <div class="faq" id="wpa3"><h2>What is WPA3?</h2>
+          <p>The newest and strongest Wi-Fi security setting. Older WPA2 is still common; WEP is broken.</p></div>
+        <p class="section-label" id="letter-X">// X</p>
+        <div class="faq" id="xss"><h2>What is XSS (Cross-Site Scripting)?</h2>
+          <p>A vulnerability where an application includes untrusted input in a page without proper encoding, so the browser runs attacker-supplied script as if it came from the site.</p><p><em>Example:</em> A name field is rendered as raw HTML, so the script runs for every visitor who views the profile.</p></div>
+        <p class="section-label" id="letter-Z">// Z</p>
+        <div class="faq" id="zero-trust"><h2>What is Zero Trust?</h2>
+          <p>A security model that doesn&#x27;t trust anything just because it&#x27;s inside the network. Every request is authenticated, authorised and checked for context like device health.</p><p><em>Example:</em> An employee on office Wi-Fi still signs in with MFA from a managed device before reaching the HR app.</p></div>
+        <div class="faq" id="zero-day"><h2>What is Zero-Day?</h2>
+          <p>A vulnerability that is unknown to the vendor or has no patch yet. The name refers to defenders having had zero days to fix it.</p><p><em>Example:</em> An attacker exploits a browser bug the browser maker hasn&#x27;t heard of. Until a patch ships, updating can&#x27;t help.</p></div>
+
+        <div class="contact-pane">
+          <div class="label">PRACTISE EVERY DAY</div>
+          <p class="note">Blackbat turns this into five-minute daily drills on your phone, with streaks, explanations and review of the ones you miss.</p>
+          <p class="seo-stores">
+            <a href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store"><img src="assets/Download From App Store.png" alt="" width="150" height="50" /></a>
+            <a href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play"><img src="assets/Get It On Playstore.png" alt="" width="150" height="58" /></a>
+          </p>
+        </div>
+
+        <p class="section-label">// MORE</p>
+        <p class="seo-links">
+          <a href="security-plus-practice-questions.html">Security+ practice questions</a>
+          <a href="network-plus-practice-questions.html">Network+ practice questions</a>
+          <a href="a-plus-practice-questions.html">A+ practice questions</a>
+          <a href="ccna-practice-questions.html">CCNA practice questions</a>
+          <a href="isc2-cc-practice-questions.html">ISC2 CC practice questions</a>
+          <a href="aws-cloud-practitioner-practice-questions.html">AWS Cloud Practitioner practice questions</a>
+          <a href="security-plus-study-plan.html">Security+ study plan</a>
+          <a href="cybersecurity-glossary.html" aria-current="page">Cybersecurity glossary</a>
+          <a href="best-ways-to-learn-cybersecurity.html">Best ways to learn cybersecurity</a>
+          <a href="learn-cybersecurity-from-zero.html">How to learn cybersecurity from zero</a>
+          <a href="cybersecurity-app-like-duolingo.html">A Duolingo-style app for cybersecurity</a>
+          <a href="roadmap.html">12-week roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="bb-footer">
+      <div class="bb-wrap bb-footer__inner">
+        <a class="bb-footer__brand" href="index.html">
+          <img src="assets/bat.png" alt="" width="28" height="28" />
+          <span>Blackbat Terminal</span>
+        </a>
+        <p class="bb-footer__tag">Learn cybersecurity. With direction.</p>
+        <nav class="bb-footer__nav" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="index.html#features">Features</a>
+          <a href="roadmap.html">Roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+          <a href="learn-cybersecurity-from-zero.html">Learn cyber from zero</a>
+          <a href="security-plus-practice-questions.html">Security+ questions</a>
+          <a href="cybersecurity-glossary.html">Glossary</a>
+          <a href="best-ways-to-learn-cybersecurity.html">Best ways to learn</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
+        <div class="bb-footer__social">
+          <a href="https://www.instagram.com/blackbat.terminal/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/blackbat.terminal/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://x.com/bblackterminal" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://www.reddit.com/user/blackbatterminal/" target="_blank" rel="noopener noreferrer">Reddit</a>
+        </div>
+        <p class="bb-footer__copy">&copy; 2026 BLACKBAT // ALL TRANSMISSIONS MONITORED</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>

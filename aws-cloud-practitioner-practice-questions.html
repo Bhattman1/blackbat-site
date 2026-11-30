@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free AWS Cloud Practitioner Practice Questions (CLF-C02) with Answers | Blackbat</title>
+  <meta name="description" content="Free AWS Certified Cloud Practitioner (CLF-C02) practice questions with answers and explanations, two from every domain. Written for beginners by Blackbat." />
+  <link rel="canonical" href="https://blackbatterminal.com/aws-cloud-practitioner-practice-questions.html" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <meta property="og:title" content="Free AWS Cloud Practitioner Practice Questions (CLF-C02) with Answers | Blackbat" />
+  <meta property="og:description" content="Free AWS Certified Cloud Practitioner (CLF-C02) practice questions with answers and explanations, two from every domain. Written for beginners by Blackbat." />
+  <meta property="og:url" content="https://blackbatterminal.com/aws-cloud-practitioner-practice-questions.html" />
+  <meta property="og:site_name" content="Blackbat Terminal" />
+  <meta property="og:image" content="https://blackbatterminal.com/assets/og-image.png" />
+  <meta property="og:type" content="article" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Free AWS Cloud Practitioner Practice Questions (CLF-C02) with Answers | Blackbat" />
+  <meta name="twitter:description" content="Free AWS Certified Cloud Practitioner (CLF-C02) practice questions with answers and explanations, two from every domain. Written for beginners by Blackbat." />
+  <meta name="twitter:image" content="https://blackbatterminal.com/assets/og-image.png" />
+  <meta name="theme-color" content="#050505" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+  <script src="js/attribution.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "name": "AWS Cloud Practitioner practice questions (CLF-C02)",
+  "about": {
+    "@type": "Thing",
+    "name": "AWS AWS Cloud Practitioner"
+  },
+  "educationalLevel": "beginner",
+  "assesses": [
+    "Cloud Concepts",
+    "Security and Compliance",
+    "Cloud Technology and Services",
+    "Billing, Pricing, and Support"
+  ],
+  "url": "https://blackbatterminal.com/aws-cloud-practitioner-practice-questions.html",
+  "publisher": {
+    "@id": "https://blackbatterminal.com/#organization"
+  },
+  "hasPart": [
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Which design best demonstrates fault tolerance for a web workload?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "One large instance with daily backups"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "One instance with additional storage"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Multiple volumes on one host server"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Multiple instances with automatic failover",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Redundant instances and automatic failover allow service to continue when an individual component fails."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Which on-premises cost disappears entirely when a company moves its servers to AWS?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Paying staff to manage the company's own application code"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Buying licenses for software the company still uses"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Securing the data that the company stores and processes"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Replacing servers at the end of each hardware refresh cycle",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "AWS owns and refreshes the hardware, so the customer no longer buys replacement servers every few years. Application work, software licensing, and protecting data remain the customer's costs and responsibilities."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "A team's EC2 launches fail because the account has reached its limit on vCPUs for On-Demand instances. Where can it view and request an increase to that limit?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "AWS Budgets"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "AWS Artifact"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "AWS License Manager"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Service Quotas",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Service Quotas shows the default and applied quotas for each service in a Region and lets you request increases, and it can alarm through CloudWatch as usage approaches a quota. Trusted Advisor also flags quotas that are close to their limits."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "AWS WAF can be attached directly to which resource to filter web requests?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "An Amazon EBS volume"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "An Amazon SQS queue"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "An IAM user group"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 0,
+        "text": "An Application Load Balancer",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "AWS WAF protects HTTP(S) entry points: CloudFront distributions, Application Load Balancers, API Gateway REST APIs, AppSync, Cognito user pools, and others. Volumes, queues, and IAM groups do not receive web requests."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Which service provides persistent block storage volumes for Amazon EC2 instances?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Amazon S3"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Amazon EFS"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Amazon FSx"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Amazon EBS",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Amazon EBS provides persistent block-level storage volumes that attach to supported EC2 instances."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "What connects Availability Zones within the same AWS Region?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Customer-managed satellite links"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Public internet connections only"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Offline data transfer appliances"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Low-latency redundant networking",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Availability Zones in a Region are interconnected through highly available, low-latency private networking."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Which service shows events and scheduled changes that may affect resources in a customer's AWS account?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "AWS Pricing Calculator"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "AWS License Manager"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Amazon Inspector"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 1,
+        "text": "AWS Health Dashboard",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "AWS Health Dashboard provides account-specific visibility into service events and planned lifecycle changes."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "A team must estimate next year's cost of a new application before anything is deployed, and separately review last quarter's actual spend by service. Which tools fit, in order?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "AWS Cost Explorer, then AWS Pricing Calculator"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "AWS Budgets, then AWS Trusted Advisor"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "AWS Cost and Usage Report, then AWS Budgets"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 0,
+        "text": "AWS Pricing Calculator, then AWS Cost Explorer",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "AWS Pricing Calculator estimates costs for architectures that do not exist yet. Cost Explorer analyzes historical (and forecast) spend for resources you already run. Swapping them is the common mistake."
+        }
+      }
+    }
+  ]
+}
+  </script>
+
+  <style>
+    .seo-q { margin: 0 0 1.5rem; padding: 1rem 1.1rem; border: 1px solid rgba(255,255,255,.12); border-radius: 12px; }
+    .seo-q h3 { margin: 0 0 .6rem; font-size: 1rem; line-height: 1.45; }
+    .seo-q ol { margin: 0 0 .6rem; padding: 0 0 0 2.1rem; }
+    .seo-q li { margin: .2rem 0; }
+    .seo-q details summary { cursor: pointer; color: #00ff41; }
+    .seo-q details p { margin: .5rem 0 0; }
+    .seo-meta { opacity: .6; font-size: .8rem; margin: 0 0 .4rem; }
+    .seo-stores { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; margin-top: .8rem; }
+    .seo-stores img { height: 44px; width: auto; }
+    .seo-links a { display: inline-block; margin: 0 1rem .5rem 0; }
+    .seo-jump a, .seo-links a { color: #00ff41; }
+    .seo-jump a { display: inline-block; padding: .15rem .3rem; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="bb-page">
+    <a class="bb-skip" href="#main">Skip to content</a>
+    <header class="bb-header">
+      <div class="bb-header__inner">
+        <a class="bb-logo" href="index.html" aria-label="Blackbat Terminal home">
+          <img src="assets/bat.png" alt="" width="40" height="40" />
+          <span class="bb-logo__text">BLACK BAT<span>Terminal</span></span>
+        </a>
+        <nav class="bb-nav" id="site-nav" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="roadmap.html">Roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="support.html">Support</a>
+          <div class="bb-nav__stores">
+            <a class="bb-header__badge" href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store">
+              <img src="assets/Download From App Store.png" alt="" width="498" height="167" />
+            </a>
+            <a class="bb-header__badge bb-header__badge--play" href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play">
+              <img src="assets/Get It On Playstore.png" alt="" width="646" height="250" />
+            </a>
+          </div>
+        </nav>
+        <div class="bb-header__actions">
+          <a class="bb-header__badge" href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store">
+            <img src="assets/Download From App Store.png" alt="" width="498" height="167" />
+          </a>
+          <a class="bb-header__badge bb-header__badge--play" href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play">
+            <img src="assets/Get It On Playstore.png" alt="" width="646" height="250" />
+          </a>
+        </div>
+        <button class="bb-menu-btn" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="bb-main" id="main">
+      <div class="bb-wrap bb-doc">
+        <p class="bb-eyebrow">// AWS CLOUD PRACTITIONER_PRACTICE</p>
+        <h1>AWS Cloud Practitioner practice questions (CLF-C02)</h1>
+        <p class="lede">Free AWS Certified Cloud Practitioner practice questions with answers and plain-English explanations, covering all four CLF-C02 domains.</p>
+        <p>These 8 free questions come from Blackbat's AWS Cloud Practitioner question bank, two from each exam domain. Pick an answer, then tap <em>Show answer</em> for the explanation. The app has hundreds more, written for beginners and grouped by exam objective.</p>
+        <p class="section-label">// EXAM_DOMAINS</p>
+        <ul><li><strong>CLF-C02 domain 1:</strong> Cloud Concepts</li><li><strong>CLF-C02 domain 2:</strong> Security and Compliance</li><li><strong>CLF-C02 domain 3:</strong> Cloud Technology and Services</li><li><strong>CLF-C02 domain 4:</strong> Billing, Pricing, and Support</li></ul>
+        <p class="section-label">// QUESTIONS</p>
+
+        <div class="seo-q">
+          <p class="seo-meta">Question 1 · Cloud Concepts</p>
+          <h3>Which design best demonstrates fault tolerance for a web workload?</h3>
+          <ol type="A"><li>One large instance with daily backups</li><li>One instance with additional storage</li><li>Multiple instances with automatic failover</li><li>Multiple volumes on one host server</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Multiple instances with automatic failover</strong></p>
+            <p>Redundant instances and automatic failover allow service to continue when an individual component fails.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 2 · Cloud Concepts</p>
+          <h3>Which on-premises cost disappears entirely when a company moves its servers to AWS?</h3>
+          <ol type="A"><li>Paying staff to manage the company&#x27;s own application code</li><li>Buying licenses for software the company still uses</li><li>Replacing servers at the end of each hardware refresh cycle</li><li>Securing the data that the company stores and processes</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Replacing servers at the end of each hardware refresh cycle</strong></p>
+            <p>AWS owns and refreshes the hardware, so the customer no longer buys replacement servers every few years. Application work, software licensing, and protecting data remain the customer&#x27;s costs and responsibilities.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 3 · Security and Compliance</p>
+          <h3>A team&#x27;s EC2 launches fail because the account has reached its limit on vCPUs for On-Demand instances. Where can it view and request an increase to that limit?</h3>
+          <ol type="A"><li>AWS Budgets</li><li>AWS Artifact</li><li>Service Quotas</li><li>AWS License Manager</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Service Quotas</strong></p>
+            <p>Service Quotas shows the default and applied quotas for each service in a Region and lets you request increases, and it can alarm through CloudWatch as usage approaches a quota. Trusted Advisor also flags quotas that are close to their limits.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 4 · Security and Compliance</p>
+          <h3>AWS WAF can be attached directly to which resource to filter web requests?</h3>
+          <ol type="A"><li>An Application Load Balancer</li><li>An Amazon EBS volume</li><li>An Amazon SQS queue</li><li>An IAM user group</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>A. An Application Load Balancer</strong></p>
+            <p>AWS WAF protects HTTP(S) entry points: CloudFront distributions, Application Load Balancers, API Gateway REST APIs, AppSync, Cognito user pools, and others. Volumes, queues, and IAM groups do not receive web requests.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 5 · Cloud Technology and Services</p>
+          <h3>Which service provides persistent block storage volumes for Amazon EC2 instances?</h3>
+          <ol type="A"><li>Amazon S3</li><li>Amazon EFS</li><li>Amazon EBS</li><li>Amazon FSx</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Amazon EBS</strong></p>
+            <p>Amazon EBS provides persistent block-level storage volumes that attach to supported EC2 instances.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 6 · Cloud Technology and Services</p>
+          <h3>What connects Availability Zones within the same AWS Region?</h3>
+          <ol type="A"><li>Customer-managed satellite links</li><li>Public internet connections only</li><li>Low-latency redundant networking</li><li>Offline data transfer appliances</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Low-latency redundant networking</strong></p>
+            <p>Availability Zones in a Region are interconnected through highly available, low-latency private networking.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 7 · Billing, Pricing, and Support</p>
+          <h3>Which service shows events and scheduled changes that may affect resources in a customer&#x27;s AWS account?</h3>
+          <ol type="A"><li>AWS Pricing Calculator</li><li>AWS Health Dashboard</li><li>AWS License Manager</li><li>Amazon Inspector</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>B. AWS Health Dashboard</strong></p>
+            <p>AWS Health Dashboard provides account-specific visibility into service events and planned lifecycle changes.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 8 · Billing, Pricing, and Support</p>
+          <h3>A team must estimate next year&#x27;s cost of a new application before anything is deployed, and separately review last quarter&#x27;s actual spend by service. Which tools fit, in order?</h3>
+          <ol type="A"><li>AWS Pricing Calculator, then AWS Cost Explorer</li><li>AWS Cost Explorer, then AWS Pricing Calculator</li><li>AWS Budgets, then AWS Trusted Advisor</li><li>AWS Cost and Usage Report, then AWS Budgets</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>A. AWS Pricing Calculator, then AWS Cost Explorer</strong></p>
+            <p>AWS Pricing Calculator estimates costs for architectures that do not exist yet. Cost Explorer analyzes historical (and forecast) spend for resources you already run. Swapping them is the common mistake.</p>
+          </details>
+        </div>
+        <p class="section-label">// HOW_TO_STUDY</p>
+        <div class="faq"><h3>How many practice questions should I do before the AWS Cloud Practitioner exam?</h3>
+          <p>There's no magic number, but most people who pass work through several hundred questions and, more importantly, review every one they get wrong until they can explain why the right answer is right. Short daily sessions beat a few long cramming days.</p></div>
+        <div class="faq"><h3>Are these the real exam questions?</h3>
+          <p>No. They're original practice questions written to match the published CLF-C02 exam objectives. Nobody can legally share real exam questions, and you should be wary of anyone who claims to.</p></div>
+
+        <div class="contact-pane">
+          <div class="label">PRACTISE EVERY DAY</div>
+          <p class="note">Blackbat turns this into five-minute daily drills on your phone, with streaks, explanations and review of the ones you miss.</p>
+          <p class="seo-stores">
+            <a href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store"><img src="assets/Download From App Store.png" alt="" width="150" height="50" /></a>
+            <a href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play"><img src="assets/Get It On Playstore.png" alt="" width="150" height="58" /></a>
+          </p>
+        </div>
+
+        <p class="section-label">// MORE</p>
+        <p class="seo-links">
+          <a href="security-plus-practice-questions.html">Security+ practice questions</a>
+          <a href="network-plus-practice-questions.html">Network+ practice questions</a>
+          <a href="a-plus-practice-questions.html">A+ practice questions</a>
+          <a href="ccna-practice-questions.html">CCNA practice questions</a>
+          <a href="isc2-cc-practice-questions.html">ISC2 CC practice questions</a>
+          <a href="aws-cloud-practitioner-practice-questions.html" aria-current="page">AWS Cloud Practitioner practice questions</a>
+          <a href="security-plus-study-plan.html">Security+ study plan</a>
+          <a href="cybersecurity-glossary.html">Cybersecurity glossary</a>
+          <a href="best-ways-to-learn-cybersecurity.html">Best ways to learn cybersecurity</a>
+          <a href="learn-cybersecurity-from-zero.html">How to learn cybersecurity from zero</a>
+          <a href="cybersecurity-app-like-duolingo.html">A Duolingo-style app for cybersecurity</a>
+          <a href="roadmap.html">12-week roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="bb-footer">
+      <div class="bb-wrap bb-footer__inner">
+        <a class="bb-footer__brand" href="index.html">
+          <img src="assets/bat.png" alt="" width="28" height="28" />
+          <span>Blackbat Terminal</span>
+        </a>
+        <p class="bb-footer__tag">Learn cybersecurity. With direction.</p>
+        <nav class="bb-footer__nav" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="index.html#features">Features</a>
+          <a href="roadmap.html">Roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+          <a href="learn-cybersecurity-from-zero.html">Learn cyber from zero</a>
+          <a href="security-plus-practice-questions.html">Security+ questions</a>
+          <a href="cybersecurity-glossary.html">Glossary</a>
+          <a href="best-ways-to-learn-cybersecurity.html">Best ways to learn</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
+        <div class="bb-footer__social">
+          <a href="https://www.instagram.com/blackbat.terminal/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/blackbat.terminal/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://x.com/bblackterminal" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://www.reddit.com/user/blackbatterminal/" target="_blank" rel="noopener noreferrer">Reddit</a>
+        </div>
+        <p class="bb-footer__copy">&copy; 2026 BLACKBAT // ALL TRANSMISSIONS MONITORED</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>

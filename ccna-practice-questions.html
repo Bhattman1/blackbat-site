@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free CCNA Practice Questions (200-301) with Answers | Blackbat</title>
+  <meta name="description" content="Free Cisco CCNA (200-301) practice questions with answers and explanations, two from each exam topic area. Written for beginners by Blackbat." />
+  <link rel="canonical" href="https://blackbatterminal.com/ccna-practice-questions.html" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <meta property="og:title" content="Free CCNA Practice Questions (200-301) with Answers | Blackbat" />
+  <meta property="og:description" content="Free Cisco CCNA (200-301) practice questions with answers and explanations, two from each exam topic area. Written for beginners by Blackbat." />
+  <meta property="og:url" content="https://blackbatterminal.com/ccna-practice-questions.html" />
+  <meta property="og:site_name" content="Blackbat Terminal" />
+  <meta property="og:image" content="https://blackbatterminal.com/assets/og-image.png" />
+  <meta property="og:type" content="article" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Free CCNA Practice Questions (200-301) with Answers | Blackbat" />
+  <meta name="twitter:description" content="Free Cisco CCNA (200-301) practice questions with answers and explanations, two from each exam topic area. Written for beginners by Blackbat." />
+  <meta name="twitter:image" content="https://blackbatterminal.com/assets/og-image.png" />
+  <meta name="theme-color" content="#050505" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+  <script src="js/attribution.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "name": "CCNA practice questions (200-301)",
+  "about": {
+    "@type": "Thing",
+    "name": "Cisco CCNA"
+  },
+  "educationalLevel": "beginner",
+  "assesses": [
+    "Network Fundamentals",
+    "Network Access",
+    "IP Connectivity",
+    "IP Services",
+    "Security Fundamentals",
+    "Automation and Programmability"
+  ],
+  "url": "https://blackbatterminal.com/ccna-practice-questions.html",
+  "publisher": {
+    "@id": "https://blackbatterminal.com/#organization"
+  },
+  "hasPart": [
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Inside a virtualization host, what connects the virtual NICs of several VMs to each other and to the server's physical NIC?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "A virtual router ID"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "A container image"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "A hypervisor snapshot"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "A virtual switch",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "The hypervisor's virtual switch forwards frames between VM vNICs and uplinks them through the physical NIC. When the VMs sit in different VLANs, the physical switch port facing the host is usually an 802.1Q trunk."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Wi-Fi 6E extends 802.11ax into which frequency band?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "5 GHz"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "2.4 GHz"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "900 MHz"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "6 GHz",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Wi-Fi 6E is 802.11ax in the 6 GHz band, which adds a large block of clean spectrum. 6 GHz operation requires WPA3 (or OWE on open networks)."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "PCs in VLAN 10 and VLAN 20 on the same Layer 2 switch reach hosts in their own VLAN but not each other. What is required?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "A second trunk link between the switches"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "Spanning tree enabled for both VLANs"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "A larger MAC address table on the switch"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 0,
+        "text": "A Layer 3 device routing between the VLANs",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Each VLAN is its own subnet and broadcast domain, so traffic between them must be routed: SVIs on a multilayer switch, or a router-on-a-stick with 802.1Q subinterfaces."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "What does channel-group mode on do on Cisco switch interfaces?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Negotiates a channel using LACP active messages"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "Negotiates a channel using PAgP desirable messages"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Disables the channel until STP converges"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 0,
+        "text": "Forces a static channel without negotiation",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Mode on creates a static EtherChannel and sends no LACP or PAgP negotiation messages."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "What information does a router primarily use to forward an IP packet?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Source MAC address"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "Application filename"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Ethernet preamble"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 1,
+        "text": "Destination IP address",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "A router matches the destination IP address against its routing table."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "What address do hosts use as their gateway when HSRP is deployed?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "The active router's physical address"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "The standby router's physical address"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "The subnet broadcast address"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 0,
+        "text": "The HSRP virtual IP address",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Hosts use the shared virtual IP, allowing gateway service to survive a router failure."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Which AAA function records user activity and resource consumption?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Authentication"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Authorization"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "Attestation"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 3,
+        "text": "Accounting",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "AAA accounting records session activity, commands, connection times, and resource usage."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Dual-stack clients time out connecting to web.example.com, while IPv4-only clients work. nslookup shows an AAAA record pointing to a decommissioned server. What is the fix?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Add a second A record for the same name"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "Lower the MX preference for the server"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Create a PTR record for the IPv4 address"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 0,
+        "text": "Update or remove the stale AAAA record",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Dual-stack clients prefer the AAAA (IPv6) answer, so a stale AAAA sends them to a dead server while A-only clients are fine. Correct the AAAA record or remove it until IPv6 service is ready."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Which task is a good fit for an agentic AI assistant in network operations?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Replacing spanning tree as the loop-prevention mechanism"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "Forwarding packets in a switch's hardware data plane"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Electing the OSPF designated router on a segment"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 0,
+        "text": "Gathering show output across devices to triage an incident",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Agents work at the operations layer: collecting and correlating data, opening tickets, and proposing or (with approval) executing changes. Protocol functions such as STP, forwarding, and DR election stay on the devices."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Compared with SNMP polling, how does model-driven streaming telemetry usually deliver operational data?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Collectors open console sessions each minute"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Routers broadcast complete configurations"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "Switches store metrics only in startup-config"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 3,
+        "text": "Devices push subscribed updates to collectors",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "With SNMP the manager polls the agent on a schedule (plus traps for events). Streaming telemetry reverses this: devices push subscribed data to collectors periodically or on change, which scales better for high-frequency data."
+        }
+      }
+    }
+  ]
+}
+  </script>
+
+  <style>
+    .seo-q { margin: 0 0 1.5rem; padding: 1rem 1.1rem; border: 1px solid rgba(255,255,255,.12); border-radius: 12px; }
+    .seo-q h3 { margin: 0 0 .6rem; font-size: 1rem; line-height: 1.45; }
+    .seo-q ol { margin: 0 0 .6rem; padding: 0 0 0 2.1rem; }
+    .seo-q li { margin: .2rem 0; }
+    .seo-q details summary { cursor: pointer; color: #00ff41; }
+    .seo-q details p { margin: .5rem 0 0; }
+    .seo-meta { opacity: .6; font-size: .8rem; margin: 0 0 .4rem; }
+    .seo-stores { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; margin-top: .8rem; }
+    .seo-stores img { height: 44px; width: auto; }
+    .seo-links a { display: inline-block; margin: 0 1rem .5rem 0; }
+    .seo-jump a, .seo-links a { color: #00ff41; }
+    .seo-jump a { display: inline-block; padding: .15rem .3rem; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="bb-page">
+    <a class="bb-skip" href="#main">Skip to content</a>
+    <header class="bb-header">
+      <div class="bb-header__inner">
+        <a class="bb-logo" href="index.html" aria-label="Blackbat Terminal home">
+          <img src="assets/bat.png" alt="" width="40" height="40" />
+          <span class="bb-logo__text">BLACK BAT<span>Terminal</span></span>
+        </a>
+        <nav class="bb-nav" id="site-nav" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="roadmap.html">Roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="support.html">Support</a>
+          <div class="bb-nav__stores">
+            <a class="bb-header__badge" href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store">
+              <img src="assets/Download From App Store.png" alt="" width="498" height="167" />
+            </a>
+            <a class="bb-header__badge bb-header__badge--play" href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play">
+              <img src="assets/Get It On Playstore.png" alt="" width="646" height="250" />
+            </a>
+          </div>
+        </nav>
+        <div class="bb-header__actions">
+          <a class="bb-header__badge" href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store">
+            <img src="assets/Download From App Store.png" alt="" width="498" height="167" />
+          </a>
+          <a class="bb-header__badge bb-header__badge--play" href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play">
+            <img src="assets/Get It On Playstore.png" alt="" width="646" height="250" />
+          </a>
+        </div>
+        <button class="bb-menu-btn" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="bb-main" id="main">
+      <div class="bb-wrap bb-doc">
+        <p class="bb-eyebrow">// CCNA_PRACTICE</p>
+        <h1>CCNA practice questions (200-301)</h1>
+        <p class="lede">Free Cisco CCNA practice questions with answers and plain-English explanations, across the 200-301 exam topics.</p>
+        <p>These 10 free questions come from Blackbat's CCNA question bank, two from each exam domain. Pick an answer, then tap <em>Show answer</em> for the explanation. The app has hundreds more, written for beginners and grouped by exam objective.</p>
+        <p class="section-label">// EXAM_DOMAINS</p>
+        <ul><li><strong>200-301 domain 1:</strong> Network Fundamentals</li><li><strong>200-301 domain 2:</strong> Network Access</li><li><strong>200-301 domain 3:</strong> IP Connectivity</li><li><strong>200-301 domain 4:</strong> IP Services</li><li><strong>200-301 domain 5:</strong> Security Fundamentals</li><li><strong>200-301 domain 6:</strong> Automation and Programmability</li></ul>
+        <p class="section-label">// QUESTIONS</p>
+
+        <div class="seo-q">
+          <p class="seo-meta">Question 1 · Network Fundamentals</p>
+          <h3>Inside a virtualization host, what connects the virtual NICs of several VMs to each other and to the server&#x27;s physical NIC?</h3>
+          <ol type="A"><li>A virtual router ID</li><li>A container image</li><li>A virtual switch</li><li>A hypervisor snapshot</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. A virtual switch</strong></p>
+            <p>The hypervisor&#x27;s virtual switch forwards frames between VM vNICs and uplinks them through the physical NIC. When the VMs sit in different VLANs, the physical switch port facing the host is usually an 802.1Q trunk.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 2 · Network Fundamentals</p>
+          <h3>Wi-Fi 6E extends 802.11ax into which frequency band?</h3>
+          <ol type="A"><li>5 GHz</li><li>2.4 GHz</li><li>6 GHz</li><li>900 MHz</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. 6 GHz</strong></p>
+            <p>Wi-Fi 6E is 802.11ax in the 6 GHz band, which adds a large block of clean spectrum. 6 GHz operation requires WPA3 (or OWE on open networks).</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 3 · Network Access</p>
+          <h3>PCs in VLAN 10 and VLAN 20 on the same Layer 2 switch reach hosts in their own VLAN but not each other. What is required?</h3>
+          <ol type="A"><li>A Layer 3 device routing between the VLANs</li><li>A second trunk link between the switches</li><li>Spanning tree enabled for both VLANs</li><li>A larger MAC address table on the switch</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>A. A Layer 3 device routing between the VLANs</strong></p>
+            <p>Each VLAN is its own subnet and broadcast domain, so traffic between them must be routed: SVIs on a multilayer switch, or a router-on-a-stick with 802.1Q subinterfaces.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 4 · Network Access</p>
+          <h3>What does channel-group mode on do on Cisco switch interfaces?</h3>
+          <ol type="A"><li>Forces a static channel without negotiation</li><li>Negotiates a channel using LACP active messages</li><li>Negotiates a channel using PAgP desirable messages</li><li>Disables the channel until STP converges</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>A. Forces a static channel without negotiation</strong></p>
+            <p>Mode on creates a static EtherChannel and sends no LACP or PAgP negotiation messages.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 5 · IP Connectivity</p>
+          <h3>What information does a router primarily use to forward an IP packet?</h3>
+          <ol type="A"><li>Source MAC address</li><li>Destination IP address</li><li>Application filename</li><li>Ethernet preamble</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>B. Destination IP address</strong></p>
+            <p>A router matches the destination IP address against its routing table.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 6 · IP Connectivity</p>
+          <h3>What address do hosts use as their gateway when HSRP is deployed?</h3>
+          <ol type="A"><li>The HSRP virtual IP address</li><li>The active router&#x27;s physical address</li><li>The standby router&#x27;s physical address</li><li>The subnet broadcast address</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>A. The HSRP virtual IP address</strong></p>
+            <p>Hosts use the shared virtual IP, allowing gateway service to survive a router failure.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 7 · IP Services</p>
+          <h3>Which AAA function records user activity and resource consumption?</h3>
+          <ol type="A"><li>Authentication</li><li>Authorization</li><li>Attestation</li><li>Accounting</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>D. Accounting</strong></p>
+            <p>AAA accounting records session activity, commands, connection times, and resource usage.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 8 · IP Services</p>
+          <h3>Dual-stack clients time out connecting to web.example.com, while IPv4-only clients work. nslookup shows an AAAA record pointing to a decommissioned server. What is the fix?</h3>
+          <ol type="A"><li>Update or remove the stale AAAA record</li><li>Add a second A record for the same name</li><li>Lower the MX preference for the server</li><li>Create a PTR record for the IPv4 address</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>A. Update or remove the stale AAAA record</strong></p>
+            <p>Dual-stack clients prefer the AAAA (IPv6) answer, so a stale AAAA sends them to a dead server while A-only clients are fine. Correct the AAAA record or remove it until IPv6 service is ready.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 9 · Security Fundamentals</p>
+          <h3>Which task is a good fit for an agentic AI assistant in network operations?</h3>
+          <ol type="A"><li>Gathering show output across devices to triage an incident</li><li>Replacing spanning tree as the loop-prevention mechanism</li><li>Forwarding packets in a switch&#x27;s hardware data plane</li><li>Electing the OSPF designated router on a segment</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>A. Gathering show output across devices to triage an incident</strong></p>
+            <p>Agents work at the operations layer: collecting and correlating data, opening tickets, and proposing or (with approval) executing changes. Protocol functions such as STP, forwarding, and DR election stay on the devices.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 10 · Security Fundamentals</p>
+          <h3>Compared with SNMP polling, how does model-driven streaming telemetry usually deliver operational data?</h3>
+          <ol type="A"><li>Collectors open console sessions each minute</li><li>Routers broadcast complete configurations</li><li>Switches store metrics only in startup-config</li><li>Devices push subscribed updates to collectors</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>D. Devices push subscribed updates to collectors</strong></p>
+            <p>With SNMP the manager polls the agent on a schedule (plus traps for events). Streaming telemetry reverses this: devices push subscribed data to collectors periodically or on change, which scales better for high-frequency data.</p>
+          </details>
+        </div>
+        <p class="section-label">// HOW_TO_STUDY</p>
+        <div class="faq"><h3>How many practice questions should I do before the CCNA exam?</h3>
+          <p>There's no magic number, but most people who pass work through several hundred questions and, more importantly, review every one they get wrong until they can explain why the right answer is right. Short daily sessions beat a few long cramming days.</p></div>
+        <div class="faq"><h3>Are these the real exam questions?</h3>
+          <p>No. They're original practice questions written to match the published 200-301 exam objectives. Nobody can legally share real exam questions, and you should be wary of anyone who claims to.</p></div>
+
+        <div class="contact-pane">
+          <div class="label">PRACTISE EVERY DAY</div>
+          <p class="note">Blackbat turns this into five-minute daily drills on your phone, with streaks, explanations and review of the ones you miss.</p>
+          <p class="seo-stores">
+            <a href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store"><img src="assets/Download From App Store.png" alt="" width="150" height="50" /></a>
+            <a href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play"><img src="assets/Get It On Playstore.png" alt="" width="150" height="58" /></a>
+          </p>
+        </div>
+
+        <p class="section-label">// MORE</p>
+        <p class="seo-links">
+          <a href="security-plus-practice-questions.html">Security+ practice questions</a>
+          <a href="network-plus-practice-questions.html">Network+ practice questions</a>
+          <a href="a-plus-practice-questions.html">A+ practice questions</a>
+          <a href="ccna-practice-questions.html" aria-current="page">CCNA practice questions</a>
+          <a href="isc2-cc-practice-questions.html">ISC2 CC practice questions</a>
+          <a href="aws-cloud-practitioner-practice-questions.html">AWS Cloud Practitioner practice questions</a>
+          <a href="security-plus-study-plan.html">Security+ study plan</a>
+          <a href="cybersecurity-glossary.html">Cybersecurity glossary</a>
+          <a href="best-ways-to-learn-cybersecurity.html">Best ways to learn cybersecurity</a>
+          <a href="learn-cybersecurity-from-zero.html">How to learn cybersecurity from zero</a>
+          <a href="cybersecurity-app-like-duolingo.html">A Duolingo-style app for cybersecurity</a>
+          <a href="roadmap.html">12-week roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="bb-footer">
+      <div class="bb-wrap bb-footer__inner">
+        <a class="bb-footer__brand" href="index.html">
+          <img src="assets/bat.png" alt="" width="28" height="28" />
+          <span>Blackbat Terminal</span>
+        </a>
+        <p class="bb-footer__tag">Learn cybersecurity. With direction.</p>
+        <nav class="bb-footer__nav" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="index.html#features">Features</a>
+          <a href="roadmap.html">Roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+          <a href="learn-cybersecurity-from-zero.html">Learn cyber from zero</a>
+          <a href="security-plus-practice-questions.html">Security+ questions</a>
+          <a href="cybersecurity-glossary.html">Glossary</a>
+          <a href="best-ways-to-learn-cybersecurity.html">Best ways to learn</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
+        <div class="bb-footer__social">
+          <a href="https://www.instagram.com/blackbat.terminal/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/blackbat.terminal/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://x.com/bblackterminal" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://www.reddit.com/user/blackbatterminal/" target="_blank" rel="noopener noreferrer">Reddit</a>
+        </div>
+        <p class="bb-footer__copy">&copy; 2026 BLACKBAT // ALL TRANSMISSIONS MONITORED</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
