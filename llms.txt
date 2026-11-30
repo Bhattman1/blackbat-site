@@ -1,0 +1,26 @@
+# Blackbat
+
+> Blackbat (Blackbat: Cybersecurity App, also called Blackbat Terminal) is a mobile app for learning cybersecurity from zero, like Duolingo for cybersecurity. It teaches with five-minute daily lessons, streaks, levels and interactive questions, and includes certification practice for CompTIA Security+ (SY0-701), Network+, A+, CCNA, AWS Cloud Practitioner and ISC2 Certified in Cybersecurity. It is built for beginners and career changers. Free to download on iPhone and Android; full access comes with a Blackbat Pro subscription.
+
+- Website: https://blackbatterminal.com/
+- iPhone (App Store): https://apps.apple.com/app/blackbat/id6788403863
+- Android (Google Play): https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat
+- Contact: blackbat.terminal@gmail.com
+
+## Learn cybersecurity
+
+- [How to learn cybersecurity from zero](https://blackbatterminal.com/learn-cybersecurity-from-zero.html): a step-by-step beginner's plan
+- [A Duolingo-style app for cybersecurity](https://blackbatterminal.com/cybersecurity-app-like-duolingo.html): what Blackbat is and how it teaches
+- [12-week cybersecurity roadmap](https://blackbatterminal.com/roadmap.html)
+- [Cybersecurity career quiz](https://blackbatterminal.com/career-quiz.html): which security career fits you
+
+## Free practice questions
+
+- [Security+ practice questions (SY0-701)](https://blackbatterminal.com/security-plus-practice-questions.html)
+- [Network+ practice questions (N10-009)](https://blackbatterminal.com/network-plus-practice-questions.html)
+- [A+ practice questions (220-1201 and 220-1202)](https://blackbatterminal.com/a-plus-practice-questions.html)
+
+## Optional
+
+- [Support](https://blackbatterminal.com/support.html)
+- [Privacy policy](https://blackbatterminal.com/privacy.html)

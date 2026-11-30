@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Security+ Practice Questions (SY0-701) with Answers | Blackbat</title>
+  <meta name="description" content="Free CompTIA Security+ (SY0-701) practice questions with answers and explanations, two from every exam domain. Written for beginners by Blackbat." />
+  <link rel="canonical" href="https://blackbatterminal.com/security-plus-practice-questions.html" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <meta property="og:title" content="Free Security+ Practice Questions (SY0-701) with Answers | Blackbat" />
+  <meta property="og:description" content="Free CompTIA Security+ (SY0-701) practice questions with answers and explanations, two from every exam domain. Written for beginners by Blackbat." />
+  <meta property="og:url" content="https://blackbatterminal.com/security-plus-practice-questions.html" />
+  <meta property="og:site_name" content="Blackbat Terminal" />
+  <meta property="og:image" content="https://blackbatterminal.com/assets/og-image.png" />
+  <meta property="og:type" content="article" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Free Security+ Practice Questions (SY0-701) with Answers | Blackbat" />
+  <meta name="twitter:description" content="Free CompTIA Security+ (SY0-701) practice questions with answers and explanations, two from every exam domain. Written for beginners by Blackbat." />
+  <meta name="twitter:image" content="https://blackbatterminal.com/assets/og-image.png" />
+  <meta name="theme-color" content="#050505" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+  <script src="js/attribution.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "name": "Security+ practice questions (SY0-701)",
+  "about": {
+    "@type": "Thing",
+    "name": "CompTIA Security+"
+  },
+  "educationalLevel": "beginner",
+  "assesses": [
+    "General Security Concepts",
+    "Threats, Vulnerabilities, and Mitigations",
+    "Security Architecture",
+    "Security Operations",
+    "Security Program Management and Oversight"
+  ],
+  "url": "https://blackbatterminal.com/security-plus-practice-questions.html",
+  "publisher": {
+    "@id": "https://blackbatterminal.com/#organization"
+  },
+  "hasPart": [
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "A user's session is challenged for re-authentication when their risk score rises mid-session after a login from a new device. Which zero trust concept is this?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Implicit trust zone"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "Policy enforcement point"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Federation"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 1,
+        "text": "Adaptive identity",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Adaptive identity adjusts authentication requirements using context such as device, location, and behavior. The policy enforcement point applies decisions but doesn't score risk."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Why should cloud encryption keys be held in a separate key management service rather than stored alongside the encrypted data?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Keys stored next to data rotate automatically"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "Separate keys make the stored data immutable"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "It lets backups skip encryption entirely"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 1,
+        "text": "A breach of the storage alone won't expose the keys",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Keeping keys in a KMS or HSM with its own access controls means an attacker who copies the storage gets only ciphertext."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Placing payment systems on a dedicated network with strict ACLs is:",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Air gapping"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Tokenization"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "Load balancing"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 3,
+        "text": "Network segmentation",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "A dedicated network with strict ACLs is segmentation: the systems still communicate, but only through controlled paths. An air gap would remove the connection entirely."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "An attacker posts a malicious script in a forum comment that runs in other users' browsers when they view the page. This is:",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "SQL injection"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "CSRF"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Directory traversal"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Stored XSS",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Stored (persistent) XSS saves malicious script on the server; every visitor who loads the page executes it in their browser."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Placing public web servers in a subnet separated from internal databases uses:",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Air-gapped network"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Flat network"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Jump server"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Screened subnet (DMZ)",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "A screened subnet puts internet-facing servers in their own zone between two filtering points, so a compromised web server can't reach the databases directly."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "A monolithic app is split into 30 microservices that call each other over APIs. Which security consideration grows the MOST?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Physical security of the developers' laptops"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Backup tape rotation for the database"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Screen-lock settings on user desktops"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Authenticating and securing service-to-service calls",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Microservices turn internal function calls into network API calls, so each one needs authentication, authorization and encryption. A benefit is that a failure or breach in one service can be contained."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Continuously matching newly published CVEs against the asset inventory is part of which process?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Change management"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Capacity planning"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Incident response"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Vulnerability management",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Vulnerability management covers identification, analysis, prioritization, remediation, and validation. The asset inventory tells you which disclosures actually apply."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "A team must collect detailed process and file telemetry from laptops that are often off the corporate network. Which monitoring approach BEST fits?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Agentless polling from a central server"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "SNMP traps sent from the core switch"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "NetFlow exported from the edge router"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Agent-based monitoring on each laptop",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "An agent runs on the device, collects rich local data, and reports whenever the laptop has internet access. Agentless polling needs network reachability and sees less; SNMP and NetFlow do not see processes or files."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Role-based training for developers on secure coding is:",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "General awareness training"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "A phishing simulation"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Policy acknowledgment"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Targeted, role-based training",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Role-based training addresses the specific risks of a job, such as secure coding for developers. General awareness training is the baseline everyone gets."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "A cross-functional group of executives meets monthly to prioritize security initiatives and approve policy exceptions. Which governance structure is this?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Board of directors"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "Government entity"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Decentralized business unit"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 0,
+        "text": "Committee",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Committees are working groups that oversee specific areas such as security. The board sets overall direction and risk appetite but rarely approves individual exceptions."
+        }
+      }
+    }
+  ]
+}
+  </script>
+
+  <style>
+    .seo-q { margin: 0 0 1.5rem; padding: 1rem 1.1rem; border: 1px solid rgba(255,255,255,.12); border-radius: 12px; }
+    .seo-q h3 { margin: 0 0 .6rem; font-size: 1rem; line-height: 1.45; }
+    .seo-q ol { margin: 0 0 .6rem; padding: 0 0 0 2.1rem; }
+    .seo-q li { margin: .2rem 0; }
+    .seo-q details summary { cursor: pointer; color: #00ff41; }
+    .seo-q details p { margin: .5rem 0 0; }
+    .seo-meta { opacity: .6; font-size: .8rem; margin: 0 0 .4rem; }
+    .seo-stores { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; margin-top: .8rem; }
+    .seo-stores img { height: 44px; width: auto; }
+    .seo-links a { display: inline-block; margin: 0 1rem .5rem 0; }
+  </style>
+</head>
+<body>
+  <div class="bb-page">
+    <a class="bb-skip" href="#main">Skip to content</a>
+    <header class="bb-header">
+      <div class="bb-header__inner">
+        <a class="bb-logo" href="index.html" aria-label="Blackbat Terminal home">
+          <img src="assets/bat.png" alt="" width="40" height="40" />
+          <span class="bb-logo__text">BLACK BAT<span>Terminal</span></span>
+        </a>
+        <nav class="bb-nav" id="site-nav" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="roadmap.html">Roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="support.html">Support</a>
+          <div class="bb-nav__stores">
+            <a class="bb-header__badge" href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store">
+              <img src="assets/Download From App Store.png" alt="" width="498" height="167" />
+            </a>
+            <a class="bb-header__badge bb-header__badge--play" href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play">
+              <img src="assets/Get It On Playstore.png" alt="" width="646" height="250" />
+            </a>
+          </div>
+        </nav>
+        <div class="bb-header__actions">
+          <a class="bb-header__badge" href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store">
+            <img src="assets/Download From App Store.png" alt="" width="498" height="167" />
+          </a>
+          <a class="bb-header__badge bb-header__badge--play" href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play">
+            <img src="assets/Get It On Playstore.png" alt="" width="646" height="250" />
+          </a>
+        </div>
+        <button class="bb-menu-btn" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="bb-main" id="main">
+      <div class="bb-wrap bb-doc">
+        <p class="bb-eyebrow">// SECURITY+_PRACTICE</p>
+        <h1>Security+ practice questions (SY0-701)</h1>
+        <p class="lede">Free CompTIA Security+ practice questions with answers and plain-English explanations, covering all five SY0-701 exam domains.</p>
+        <p>These 10 free questions come from Blackbat's Security+ question bank, two from each exam domain. Pick an answer, then tap <em>Show answer</em> for the explanation. The app has hundreds more, written for beginners and grouped by exam objective.</p>
+        <p class="section-label">// EXAM_DOMAINS</p>
+        <ul><li><strong>SY0-701 domain 1:</strong> General Security Concepts</li><li><strong>SY0-701 domain 2:</strong> Threats, Vulnerabilities, and Mitigations</li><li><strong>SY0-701 domain 3:</strong> Security Architecture</li><li><strong>SY0-701 domain 4:</strong> Security Operations</li><li><strong>SY0-701 domain 5:</strong> Security Program Management and Oversight</li></ul>
+        <p class="section-label">// QUESTIONS</p>
+
+        <div class="seo-q">
+          <p class="seo-meta">Question 1 · General Security Concepts</p>
+          <h3>A user&#x27;s session is challenged for re-authentication when their risk score rises mid-session after a login from a new device. Which zero trust concept is this?</h3>
+          <ol type="A"><li>Implicit trust zone</li><li>Adaptive identity</li><li>Policy enforcement point</li><li>Federation</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>B. Adaptive identity</strong></p>
+            <p>Adaptive identity adjusts authentication requirements using context such as device, location, and behavior. The policy enforcement point applies decisions but doesn&#x27;t score risk.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 2 · General Security Concepts</p>
+          <h3>Why should cloud encryption keys be held in a separate key management service rather than stored alongside the encrypted data?</h3>
+          <ol type="A"><li>Keys stored next to data rotate automatically</li><li>A breach of the storage alone won&#x27;t expose the keys</li><li>Separate keys make the stored data immutable</li><li>It lets backups skip encryption entirely</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>B. A breach of the storage alone won&#x27;t expose the keys</strong></p>
+            <p>Keeping keys in a KMS or HSM with its own access controls means an attacker who copies the storage gets only ciphertext.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 3 · Threats, Vulnerabilities, and Mitigations</p>
+          <h3>Placing payment systems on a dedicated network with strict ACLs is:</h3>
+          <ol type="A"><li>Air gapping</li><li>Tokenization</li><li>Load balancing</li><li>Network segmentation</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>D. Network segmentation</strong></p>
+            <p>A dedicated network with strict ACLs is segmentation: the systems still communicate, but only through controlled paths. An air gap would remove the connection entirely.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 4 · Threats, Vulnerabilities, and Mitigations</p>
+          <h3>An attacker posts a malicious script in a forum comment that runs in other users&#x27; browsers when they view the page. This is:</h3>
+          <ol type="A"><li>SQL injection</li><li>CSRF</li><li>Stored XSS</li><li>Directory traversal</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Stored XSS</strong></p>
+            <p>Stored (persistent) XSS saves malicious script on the server; every visitor who loads the page executes it in their browser.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 5 · Security Architecture</p>
+          <h3>Placing public web servers in a subnet separated from internal databases uses:</h3>
+          <ol type="A"><li>Air-gapped network</li><li>Flat network</li><li>Screened subnet (DMZ)</li><li>Jump server</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Screened subnet (DMZ)</strong></p>
+            <p>A screened subnet puts internet-facing servers in their own zone between two filtering points, so a compromised web server can&#x27;t reach the databases directly.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 6 · Security Architecture</p>
+          <h3>A monolithic app is split into 30 microservices that call each other over APIs. Which security consideration grows the MOST?</h3>
+          <ol type="A"><li>Physical security of the developers&#x27; laptops</li><li>Backup tape rotation for the database</li><li>Authenticating and securing service-to-service calls</li><li>Screen-lock settings on user desktops</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Authenticating and securing service-to-service calls</strong></p>
+            <p>Microservices turn internal function calls into network API calls, so each one needs authentication, authorization and encryption. A benefit is that a failure or breach in one service can be contained.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 7 · Security Operations</p>
+          <h3>Continuously matching newly published CVEs against the asset inventory is part of which process?</h3>
+          <ol type="A"><li>Change management</li><li>Capacity planning</li><li>Vulnerability management</li><li>Incident response</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Vulnerability management</strong></p>
+            <p>Vulnerability management covers identification, analysis, prioritization, remediation, and validation. The asset inventory tells you which disclosures actually apply.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 8 · Security Operations</p>
+          <h3>A team must collect detailed process and file telemetry from laptops that are often off the corporate network. Which monitoring approach BEST fits?</h3>
+          <ol type="A"><li>Agentless polling from a central server</li><li>SNMP traps sent from the core switch</li><li>Agent-based monitoring on each laptop</li><li>NetFlow exported from the edge router</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Agent-based monitoring on each laptop</strong></p>
+            <p>An agent runs on the device, collects rich local data, and reports whenever the laptop has internet access. Agentless polling needs network reachability and sees less; SNMP and NetFlow do not see processes or files.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 9 · Security Program Management and Oversight</p>
+          <h3>Role-based training for developers on secure coding is:</h3>
+          <ol type="A"><li>General awareness training</li><li>A phishing simulation</li><li>Targeted, role-based training</li><li>Policy acknowledgment</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Targeted, role-based training</strong></p>
+            <p>Role-based training addresses the specific risks of a job, such as secure coding for developers. General awareness training is the baseline everyone gets.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 10 · Security Program Management and Oversight</p>
+          <h3>A cross-functional group of executives meets monthly to prioritize security initiatives and approve policy exceptions. Which governance structure is this?</h3>
+          <ol type="A"><li>Committee</li><li>Board of directors</li><li>Government entity</li><li>Decentralized business unit</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>A. Committee</strong></p>
+            <p>Committees are working groups that oversee specific areas such as security. The board sets overall direction and risk appetite but rarely approves individual exceptions.</p>
+          </details>
+        </div>
+        <p class="section-label">// HOW_TO_STUDY</p>
+        <div class="faq"><h3>How many practice questions should I do before the Security+ exam?</h3>
+          <p>There's no magic number, but most people who pass work through several hundred questions and, more importantly, review every one they get wrong until they can explain why the right answer is right. Short daily sessions beat a few long cramming days.</p></div>
+        <div class="faq"><h3>Are these the real exam questions?</h3>
+          <p>No. They're original practice questions written to match the published SY0-701 objectives. Nobody can legally share real exam questions, and you should be wary of anyone who claims to.</p></div>
+
+        <div class="contact-pane">
+          <div class="label">PRACTISE EVERY DAY</div>
+          <p class="note">Blackbat turns this into five-minute daily drills on your phone, with streaks, explanations and review of the ones you miss.</p>
+          <p class="seo-stores">
+            <a href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store"><img src="assets/Download From App Store.png" alt="" width="150" height="50" /></a>
+            <a href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play"><img src="assets/Get It On Playstore.png" alt="" width="150" height="58" /></a>
+          </p>
+        </div>
+
+        <p class="section-label">// MORE</p>
+        <p class="seo-links">
+          <a href="security-plus-practice-questions.html" aria-current="page">Security+ practice questions</a>
+          <a href="network-plus-practice-questions.html">Network+ practice questions</a>
+          <a href="a-plus-practice-questions.html">A+ practice questions</a>
+          <a href="learn-cybersecurity-from-zero.html">How to learn cybersecurity from zero</a>
+          <a href="cybersecurity-app-like-duolingo.html">A Duolingo-style app for cybersecurity</a>
+          <a href="roadmap.html">12-week roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="bb-footer">
+      <div class="bb-wrap bb-footer__inner">
+        <a class="bb-footer__brand" href="index.html">
+          <img src="assets/bat.png" alt="" width="28" height="28" />
+          <span>Blackbat Terminal</span>
+        </a>
+        <p class="bb-footer__tag">Learn cybersecurity. With direction.</p>
+        <nav class="bb-footer__nav" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="index.html#features">Features</a>
+          <a href="roadmap.html">Roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+          <a href="learn-cybersecurity-from-zero.html">Learn cyber from zero</a>
+          <a href="security-plus-practice-questions.html">Security+ questions</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
+        <div class="bb-footer__social">
+          <a href="https://www.instagram.com/blackbat.terminal/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/blackbat.terminal/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://x.com/bblackterminal" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://www.reddit.com/user/blackbatterminal/" target="_blank" rel="noopener noreferrer">Reddit</a>
+        </div>
+        <p class="bb-footer__copy">&copy; 2026 BLACKBAT // ALL TRANSMISSIONS MONITORED</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>

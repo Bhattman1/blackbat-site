@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Network+ Practice Questions (N10-009) with Answers | Blackbat</title>
+  <meta name="description" content="Free CompTIA Network+ (N10-009) practice questions with answers and explanations, two from every exam domain. Written for beginners by Blackbat." />
+  <link rel="canonical" href="https://blackbatterminal.com/network-plus-practice-questions.html" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <meta property="og:title" content="Free Network+ Practice Questions (N10-009) with Answers | Blackbat" />
+  <meta property="og:description" content="Free CompTIA Network+ (N10-009) practice questions with answers and explanations, two from every exam domain. Written for beginners by Blackbat." />
+  <meta property="og:url" content="https://blackbatterminal.com/network-plus-practice-questions.html" />
+  <meta property="og:site_name" content="Blackbat Terminal" />
+  <meta property="og:image" content="https://blackbatterminal.com/assets/og-image.png" />
+  <meta property="og:type" content="article" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Free Network+ Practice Questions (N10-009) with Answers | Blackbat" />
+  <meta name="twitter:description" content="Free CompTIA Network+ (N10-009) practice questions with answers and explanations, two from every exam domain. Written for beginners by Blackbat." />
+  <meta name="twitter:image" content="https://blackbatterminal.com/assets/og-image.png" />
+  <meta name="theme-color" content="#050505" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+  <script src="js/attribution.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "name": "Network+ practice questions (N10-009)",
+  "about": {
+    "@type": "Thing",
+    "name": "CompTIA Network+"
+  },
+  "educationalLevel": "beginner",
+  "assesses": [
+    "Networking Concepts",
+    "Network Implementation",
+    "Network Operations",
+    "Network Security",
+    "Network Troubleshooting"
+  ],
+  "url": "https://blackbatterminal.com/network-plus-practice-questions.html",
+  "publisher": {
+    "@id": "https://blackbatterminal.com/#organization"
+  },
+  "hasPart": [
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Which address range is reserved by RFC1918 for private networks?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "172.32.0.0 to 172.47.255.255"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "169.254.0.0 to 169.254.255.255"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "100.64.0.0 to 100.127.255.255"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 3,
+        "text": "172.16.0.0 to 172.31.255.255",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "RFC1918 private ranges are 10.0.0.0/8, 172.16.0.0/12 (172.16 to 172.31), and 192.168.0.0/16. 169.254.0.0/16 is APIPA link-local, and 100.64.0.0/10 is carrier-grade NAT space."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "An engineer wants to test a new ACL template without touching the production templates in the central repository. Which source-control practice fits?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Edit the main branch directly"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Copy files to a USB drive"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Disable version history"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Create a separate branch",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Branching isolates work in progress. After review and testing, the branch is merged back into the main branch."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "What does NAT allow an office full of computers to do?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Resolve domain names locally without contacting DNS"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "Encrypt all outbound traffic with IPsec by default"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Auto-assign IP addresses to clients via DHCP alone"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 1,
+        "text": "Share one public IP address for internet access",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Network Address Translation maps many private addresses to one (or a few) public addresses at the network edge."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "A large building needs a telecom room on each floor connected back to the main equipment room. What are the floor rooms typically called?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "MDFs"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "DMZs"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "NOCs"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 3,
+        "text": "IDFs",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Intermediate distribution frames serve local floor cabling and connect back to the building's main distribution frame."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Which document shows where devices are located and how they are physically cabled together?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "A logical network diagram"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "An IP addressing schema"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "A service-level agreement"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 0,
+        "text": "A physical network diagram",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "A physical diagram shows real devices, locations, ports, and cable runs. A logical diagram shows subnets, VLANs, and traffic flow regardless of physical placement."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "An engineer investigating asymmetric routing needs to see subnets, routers, gateways, and OSPF areas. Which document should she open?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "A Layer 1 diagram"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "A rack elevation"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "A cable map"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 1,
+        "text": "A Layer 3 diagram",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "A Layer 3 (logical) diagram shows IP subnets, routing boundaries, and gateways, which is what routing problems need. Rack elevations and cable maps are physical documents."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "A managed switch has Telnet, HTTP, and SSH enabled, but administrators use only SSH. Which change BEST reduces the management attack surface?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "Disable SSH and use Telnet"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Enable an additional HTTP port"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Allow management from every VLAN"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Disable Telnet and HTTP",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Unused and insecure management services should be disabled. SSH provides encrypted management, while Telnet and HTTP expose credentials or sessions."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "Many users are sent to a fake banking site because the company's caching resolver holds a forged record for the bank's domain. Which attack is this?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "ARP cache spoofing"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "MAC flooding"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "Evil twin"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 1,
+        "text": "DNS cache poisoning",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "DNS poisoning plants false records in a resolver's cache, misdirecting every client that uses it until the record expires. DNSSEC validation defends against it."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "After an SSID is switched to WPA3-only, older handheld scanners can no longer connect, while new laptops work. What is the cause?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "The scanners' IPs were reassigned"
+        },
+        {
+          "@type": "Answer",
+          "position": 2,
+          "text": "The SSID now hides its beacons"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "The APs moved to 2.4 GHz only"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 0,
+        "text": "The scanners do not support WPA3",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Clients that support only WPA2 cannot join a WPA3-only network. WPA3 transition mode or a separate SSID for legacy devices keeps them connected while they are replaced."
+        }
+      }
+    },
+    {
+      "@type": "Question",
+      "eduQuestionType": "Multiple choice",
+      "learningResourceType": "Practice problem",
+      "text": "A 1 Gbps uplink is offered 1.3 Gbps of traffic for several minutes. What happens?",
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "position": 0,
+          "text": "The link speed rises to match"
+        },
+        {
+          "@type": "Answer",
+          "position": 1,
+          "text": "Excess traffic is stored on the NIC"
+        },
+        {
+          "@type": "Answer",
+          "position": 3,
+          "text": "STP blocks the uplink to protect it"
+        }
+      ],
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "position": 2,
+        "text": "Queues fill and packets are dropped",
+        "answerExplanation": {
+          "@type": "Comment",
+          "text": "Once buffers fill, the interface tail-drops or uses QoS to drop selectively. Output drops and rising latency are the symptoms."
+        }
+      }
+    }
+  ]
+}
+  </script>
+
+  <style>
+    .seo-q { margin: 0 0 1.5rem; padding: 1rem 1.1rem; border: 1px solid rgba(255,255,255,.12); border-radius: 12px; }
+    .seo-q h3 { margin: 0 0 .6rem; font-size: 1rem; line-height: 1.45; }
+    .seo-q ol { margin: 0 0 .6rem; padding: 0 0 0 2.1rem; }
+    .seo-q li { margin: .2rem 0; }
+    .seo-q details summary { cursor: pointer; color: #00ff41; }
+    .seo-q details p { margin: .5rem 0 0; }
+    .seo-meta { opacity: .6; font-size: .8rem; margin: 0 0 .4rem; }
+    .seo-stores { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; margin-top: .8rem; }
+    .seo-stores img { height: 44px; width: auto; }
+    .seo-links a { display: inline-block; margin: 0 1rem .5rem 0; }
+  </style>
+</head>
+<body>
+  <div class="bb-page">
+    <a class="bb-skip" href="#main">Skip to content</a>
+    <header class="bb-header">
+      <div class="bb-header__inner">
+        <a class="bb-logo" href="index.html" aria-label="Blackbat Terminal home">
+          <img src="assets/bat.png" alt="" width="40" height="40" />
+          <span class="bb-logo__text">BLACK BAT<span>Terminal</span></span>
+        </a>
+        <nav class="bb-nav" id="site-nav" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="roadmap.html">Roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="support.html">Support</a>
+          <div class="bb-nav__stores">
+            <a class="bb-header__badge" href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store">
+              <img src="assets/Download From App Store.png" alt="" width="498" height="167" />
+            </a>
+            <a class="bb-header__badge bb-header__badge--play" href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play">
+              <img src="assets/Get It On Playstore.png" alt="" width="646" height="250" />
+            </a>
+          </div>
+        </nav>
+        <div class="bb-header__actions">
+          <a class="bb-header__badge" href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store">
+            <img src="assets/Download From App Store.png" alt="" width="498" height="167" />
+          </a>
+          <a class="bb-header__badge bb-header__badge--play" href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play">
+            <img src="assets/Get It On Playstore.png" alt="" width="646" height="250" />
+          </a>
+        </div>
+        <button class="bb-menu-btn" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="bb-main" id="main">
+      <div class="bb-wrap bb-doc">
+        <p class="bb-eyebrow">// NETWORK+_PRACTICE</p>
+        <h1>Network+ practice questions (N10-009)</h1>
+        <p class="lede">Free CompTIA Network+ practice questions with answers and plain-English explanations, covering all five N10-009 exam domains.</p>
+        <p>These 10 free questions come from Blackbat's Network+ question bank, two from each exam domain. Pick an answer, then tap <em>Show answer</em> for the explanation. The app has hundreds more, written for beginners and grouped by exam objective.</p>
+        <p class="section-label">// EXAM_DOMAINS</p>
+        <ul><li><strong>N10-009 domain 1:</strong> Networking Concepts</li><li><strong>N10-009 domain 2:</strong> Network Implementation</li><li><strong>N10-009 domain 3:</strong> Network Operations</li><li><strong>N10-009 domain 4:</strong> Network Security</li><li><strong>N10-009 domain 5:</strong> Network Troubleshooting</li></ul>
+        <p class="section-label">// QUESTIONS</p>
+
+        <div class="seo-q">
+          <p class="seo-meta">Question 1 · Networking Concepts</p>
+          <h3>Which address range is reserved by RFC1918 for private networks?</h3>
+          <ol type="A"><li>172.32.0.0 to 172.47.255.255</li><li>169.254.0.0 to 169.254.255.255</li><li>100.64.0.0 to 100.127.255.255</li><li>172.16.0.0 to 172.31.255.255</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>D. 172.16.0.0 to 172.31.255.255</strong></p>
+            <p>RFC1918 private ranges are 10.0.0.0/8, 172.16.0.0/12 (172.16 to 172.31), and 192.168.0.0/16. 169.254.0.0/16 is APIPA link-local, and 100.64.0.0/10 is carrier-grade NAT space.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 2 · Networking Concepts</p>
+          <h3>An engineer wants to test a new ACL template without touching the production templates in the central repository. Which source-control practice fits?</h3>
+          <ol type="A"><li>Edit the main branch directly</li><li>Copy files to a USB drive</li><li>Create a separate branch</li><li>Disable version history</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Create a separate branch</strong></p>
+            <p>Branching isolates work in progress. After review and testing, the branch is merged back into the main branch.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 3 · Network Implementation</p>
+          <h3>What does NAT allow an office full of computers to do?</h3>
+          <ol type="A"><li>Resolve domain names locally without contacting DNS</li><li>Share one public IP address for internet access</li><li>Encrypt all outbound traffic with IPsec by default</li><li>Auto-assign IP addresses to clients via DHCP alone</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>B. Share one public IP address for internet access</strong></p>
+            <p>Network Address Translation maps many private addresses to one (or a few) public addresses at the network edge.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 4 · Network Implementation</p>
+          <h3>A large building needs a telecom room on each floor connected back to the main equipment room. What are the floor rooms typically called?</h3>
+          <ol type="A"><li>MDFs</li><li>DMZs</li><li>NOCs</li><li>IDFs</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>D. IDFs</strong></p>
+            <p>Intermediate distribution frames serve local floor cabling and connect back to the building&#x27;s main distribution frame.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 5 · Network Operations</p>
+          <h3>Which document shows where devices are located and how they are physically cabled together?</h3>
+          <ol type="A"><li>A physical network diagram</li><li>A logical network diagram</li><li>An IP addressing schema</li><li>A service-level agreement</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>A. A physical network diagram</strong></p>
+            <p>A physical diagram shows real devices, locations, ports, and cable runs. A logical diagram shows subnets, VLANs, and traffic flow regardless of physical placement.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 6 · Network Operations</p>
+          <h3>An engineer investigating asymmetric routing needs to see subnets, routers, gateways, and OSPF areas. Which document should she open?</h3>
+          <ol type="A"><li>A Layer 1 diagram</li><li>A Layer 3 diagram</li><li>A rack elevation</li><li>A cable map</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>B. A Layer 3 diagram</strong></p>
+            <p>A Layer 3 (logical) diagram shows IP subnets, routing boundaries, and gateways, which is what routing problems need. Rack elevations and cable maps are physical documents.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 7 · Network Security</p>
+          <h3>A managed switch has Telnet, HTTP, and SSH enabled, but administrators use only SSH. Which change BEST reduces the management attack surface?</h3>
+          <ol type="A"><li>Disable SSH and use Telnet</li><li>Enable an additional HTTP port</li><li>Disable Telnet and HTTP</li><li>Allow management from every VLAN</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Disable Telnet and HTTP</strong></p>
+            <p>Unused and insecure management services should be disabled. SSH provides encrypted management, while Telnet and HTTP expose credentials or sessions.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 8 · Network Security</p>
+          <h3>Many users are sent to a fake banking site because the company&#x27;s caching resolver holds a forged record for the bank&#x27;s domain. Which attack is this?</h3>
+          <ol type="A"><li>ARP cache spoofing</li><li>DNS cache poisoning</li><li>MAC flooding</li><li>Evil twin</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>B. DNS cache poisoning</strong></p>
+            <p>DNS poisoning plants false records in a resolver&#x27;s cache, misdirecting every client that uses it until the record expires. DNSSEC validation defends against it.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 9 · Network Troubleshooting</p>
+          <h3>After an SSID is switched to WPA3-only, older handheld scanners can no longer connect, while new laptops work. What is the cause?</h3>
+          <ol type="A"><li>The scanners do not support WPA3</li><li>The scanners&#x27; IPs were reassigned</li><li>The SSID now hides its beacons</li><li>The APs moved to 2.4 GHz only</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>A. The scanners do not support WPA3</strong></p>
+            <p>Clients that support only WPA2 cannot join a WPA3-only network. WPA3 transition mode or a separate SSID for legacy devices keeps them connected while they are replaced.</p>
+          </details>
+        </div>
+        <div class="seo-q">
+          <p class="seo-meta">Question 10 · Network Troubleshooting</p>
+          <h3>A 1 Gbps uplink is offered 1.3 Gbps of traffic for several minutes. What happens?</h3>
+          <ol type="A"><li>The link speed rises to match</li><li>Excess traffic is stored on the NIC</li><li>Queues fill and packets are dropped</li><li>STP blocks the uplink to protect it</li></ol>
+          <details><summary>Show answer</summary>
+            <p><strong>C. Queues fill and packets are dropped</strong></p>
+            <p>Once buffers fill, the interface tail-drops or uses QoS to drop selectively. Output drops and rising latency are the symptoms.</p>
+          </details>
+        </div>
+        <p class="section-label">// HOW_TO_STUDY</p>
+        <div class="faq"><h3>How many practice questions should I do before the Network+ exam?</h3>
+          <p>There's no magic number, but most people who pass work through several hundred questions and, more importantly, review every one they get wrong until they can explain why the right answer is right. Short daily sessions beat a few long cramming days.</p></div>
+        <div class="faq"><h3>Are these the real exam questions?</h3>
+          <p>No. They're original practice questions written to match the published N10-009 objectives. Nobody can legally share real exam questions, and you should be wary of anyone who claims to.</p></div>
+
+        <div class="contact-pane">
+          <div class="label">PRACTISE EVERY DAY</div>
+          <p class="note">Blackbat turns this into five-minute daily drills on your phone, with streaks, explanations and review of the ones you miss.</p>
+          <p class="seo-stores">
+            <a href="https://apps.apple.com/app/blackbat/id6788403863" aria-label="Download Blackbat on the App Store"><img src="assets/Download From App Store.png" alt="" width="150" height="50" /></a>
+            <a href="https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat" aria-label="Get Blackbat on Google Play"><img src="assets/Get It On Playstore.png" alt="" width="150" height="58" /></a>
+          </p>
+        </div>
+
+        <p class="section-label">// MORE</p>
+        <p class="seo-links">
+          <a href="security-plus-practice-questions.html">Security+ practice questions</a>
+          <a href="network-plus-practice-questions.html" aria-current="page">Network+ practice questions</a>
+          <a href="a-plus-practice-questions.html">A+ practice questions</a>
+          <a href="learn-cybersecurity-from-zero.html">How to learn cybersecurity from zero</a>
+          <a href="cybersecurity-app-like-duolingo.html">A Duolingo-style app for cybersecurity</a>
+          <a href="roadmap.html">12-week roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="bb-footer">
+      <div class="bb-wrap bb-footer__inner">
+        <a class="bb-footer__brand" href="index.html">
+          <img src="assets/bat.png" alt="" width="28" height="28" />
+          <span>Blackbat Terminal</span>
+        </a>
+        <p class="bb-footer__tag">Learn cybersecurity. With direction.</p>
+        <nav class="bb-footer__nav" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="index.html#features">Features</a>
+          <a href="roadmap.html">Roadmap</a>
+          <a href="career-quiz.html">Career quiz</a>
+          <a href="learn-cybersecurity-from-zero.html">Learn cyber from zero</a>
+          <a href="security-plus-practice-questions.html">Security+ questions</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
+        <div class="bb-footer__social">
+          <a href="https://www.instagram.com/blackbat.terminal/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/blackbat.terminal/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://x.com/bblackterminal" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://www.reddit.com/user/blackbatterminal/" target="_blank" rel="noopener noreferrer">Reddit</a>
+        </div>
+        <p class="bb-footer__copy">&copy; 2026 BLACKBAT // ALL TRANSMISSIONS MONITORED</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
