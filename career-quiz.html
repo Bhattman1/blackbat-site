@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Career Quiz | Blackbat Terminal</title>
-  <meta name="description" content="Find your cybersecurity career path with a short Blackbat Terminal assessment tailored for beginners and career changers." />
+  <title>Cybersecurity Career Quiz: Which Cyber Job Fits You? | Blackbat</title>
+  <meta name="description" content="A free five-question cybersecurity career quiz for beginners and career changers: SOC analyst, pentester, forensics, cloud security, security engineer or GRC." />
   <link rel="canonical" href="https://blackbatterminal.com/career-quiz.html" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
-  <meta property="og:title" content="Career Quiz | Blackbat Terminal" />
-  <meta property="og:description" content="Find your cybersecurity career path with a short Blackbat Terminal assessment tailored for beginners and career changers." />
+  <meta property="og:title" content="Cybersecurity Career Quiz: Which Cyber Job Fits You? | Blackbat" />
+  <meta property="og:description" content="A free five-question cybersecurity career quiz for beginners and career changers: SOC analyst, pentester, forensics, cloud security, security engineer or GRC." />
   <meta property="og:url" content="https://blackbatterminal.com/career-quiz.html" />
   <meta property="og:site_name" content="Blackbat Terminal" />
   <meta property="og:image" content="https://blackbatterminal.com/assets/og-image.png" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@bblackterminal" />
-  <meta name="twitter:title" content="Career Quiz | Blackbat Terminal" />
-  <meta name="twitter:description" content="Find your cybersecurity career path with a short Blackbat Terminal assessment tailored for beginners and career changers." />
+  <meta name="twitter:title" content="Cybersecurity Career Quiz: Which Cyber Job Fits You? | Blackbat" />
+  <meta name="twitter:description" content="A free five-question cybersecurity career quiz for beginners and career changers: SOC analyst, pentester, forensics, cloud security, security engineer or GRC." />
   <meta name="twitter:image" content="https://blackbatterminal.com/assets/og-image.png" />
   <meta name="theme-color" content="#050505" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -24,6 +24,26 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/site.css" />
   <script src="js/attribution.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Blackbat",
+      "item": "https://blackbatterminal.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Career quiz",
+      "item": "https://blackbatterminal.com/career-quiz.html"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <div class="bb-page">
@@ -67,6 +87,11 @@
 
     <main class="bb-main" id="main">
       <div class="bb-wrap bb-enter">
+        <header class="bb-enter" id="quiz-intro">
+          <p class="bb-eyebrow">// CAREER_QUIZ</p>
+          <h1 class="bb-title">Which <em>cybersecurity career</em> fits you?</h1>
+          <p class="bb-lede">Five quick questions match you to one of six cybersecurity career paths, with your next three steps and a 12-week roadmap. Free, no sign-up.</p>
+        </header>
         <div id="quiz-shell" class="bb-quiz-shell" aria-live="polite"></div>
 
         <footer class="bb-quiz-footer bb-enter bb-enter--delay-1">
@@ -78,6 +103,23 @@
             </button>
           </div>
         </footer>
+        <section class="bb-doc" aria-labelledby="paths-heading" style="margin-top:3rem">
+          <p class="section-label">// THE_SIX_PATHS</p>
+          <h2 id="paths-heading">The six cybersecurity career paths</h2>
+          <div class="step"><h2>SOC Analyst / Blue Team</h2>
+            <p>Protect systems, monitor threats, and investigate suspicious activity across an organisation. Where to start: Learn Networking (understand how systems communicate and where attacks show up); Get comfortable with Linux (build command-line confidence for log review and triage); Explore security tools (learn SIEM, monitoring, and analysis basics)</p></div>
+          <div class="step"><h2>Penetration Tester</h2>
+            <p>Find weaknesses before attackers do: ethical hacking, reporting, and remediation guidance. Where to start: Networking &amp; web basics (learn how apps and networks are exposed on the internet); Linux &amp; scripting (automate recon and get comfortable in a pentest environment); Try guided labs (practice on legal platforms with walkthroughs and write-ups)</p></div>
+          <div class="step"><h2>Digital Forensics / IR</h2>
+            <p>Reconstruct incidents, preserve evidence, and help teams recover from breaches. Where to start: Security fundamentals (understand attacks, logs, and common incident patterns); Operating system basics (know where artifacts live on Windows and Linux); Intro to forensics tools (practice disk, memory, and log analysis workflows)</p></div>
+          <div class="step"><h2>Cloud Security</h2>
+            <p>Secure cloud workloads, identities, and data across modern infrastructure. Where to start: Networking foundations (VPCs, DNS, and how traffic flows in the cloud); Cloud fundamentals (core services, shared responsibility, and IAM basics); Hardening &amp; monitoring (learn logging, alerts, and secure configuration patterns)</p></div>
+          <div class="step"><h2>Security Engineer</h2>
+            <p>Design and build secure systems: tooling, automation, and defensive architecture. Where to start: Strong IT fundamentals (networking, Linux, and how production systems are run); Learn to code (scripting for automation and security tooling); Build small projects (parsers, dashboards, or hardening scripts you can show)</p></div>
+          <div class="step"><h2>GRC / Security Governance</h2>
+            <p>Align security with business risk: policies, audits, frameworks, and compliance. Where to start: Security fundamentals (learn core concepts teams expect you to speak about); Frameworks overview (explore NIST, ISO, and common compliance language); Risk &amp; documentation (practice writing controls, risks, and simple policies)</p></div>
+          <p>Not sure yet? Most paths start in the same place, so the <a href="roadmap.html">12-week roadmap</a> and <a href="learn-cybersecurity-from-zero.html">beginner's guide</a> work for all of them. For the most common first job, see the <a href="soc-analyst-roadmap.html">SOC analyst roadmap</a>.</p>
+        </section>
       </div>
     </main>
 
@@ -93,13 +135,26 @@
           <a href="index.html#features">Features</a>
           <a href="roadmap.html">Roadmap</a>
           <a href="career-quiz.html">Career quiz</a>
-          <a href="learn-cybersecurity-from-zero.html">Learn cyber from zero</a>
-          <a href="security-plus-practice-questions.html">Security+ questions</a>
           <a href="cybersecurity-glossary.html">Glossary</a>
           <a href="best-ways-to-learn-cybersecurity.html">Best ways to learn</a>
           <a href="index.html#faq">FAQ</a>
           <a href="support.html">Support</a>
           <a href="privacy.html">Privacy</a>
+        </nav>
+        <nav class="bb-footer__nav" aria-label="Guides and practice">
+          <a href="learn-cybersecurity-from-zero.html">How to learn cybersecurity from zero</a>
+          <a href="how-to-get-into-cybersecurity-with-no-experience.html">Get into cyber with no experience</a>
+          <a href="is-cybersecurity-hard-to-learn.html">Is cybersecurity hard to learn?</a>
+          <a href="soc-analyst-roadmap.html">SOC analyst roadmap</a>
+          <a href="security-plus-vs-network-plus.html">Security+ vs Network+</a>
+          <a href="security-plus-study-plan.html">Security+ study plan</a>
+          <a href="network-plus-study-plan.html">Network+ study plan</a>
+          <a href="security-plus-practice-questions.html">Security+ practice questions</a>
+          <a href="network-plus-practice-questions.html">Network+ practice questions</a>
+          <a href="a-plus-practice-questions.html">A+ practice questions</a>
+          <a href="ccna-practice-questions.html">CCNA practice questions</a>
+          <a href="isc2-cc-practice-questions.html">ISC2 CC practice questions</a>
+          <a href="aws-cloud-practitioner-practice-questions.html">AWS Cloud Practitioner practice questions</a>
         </nav>
         <div class="bb-footer__social">
           <a href="https://www.instagram.com/blackbat.terminal/" target="_blank" rel="noopener noreferrer">Instagram</a>
