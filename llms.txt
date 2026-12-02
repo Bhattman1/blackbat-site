@@ -5,6 +5,7 @@
 - Website: https://blackbatterminal.com/
 - iPhone (App Store): https://apps.apple.com/app/blackbat/id6788403863
 - Android (Google Play): https://play.google.com/store/apps/details?id=com.milindbhatt.blackbat
+- Instagram: https://www.instagram.com/blackbat.terminal/ (30,000+ followers)
 - Contact: blackbat.terminal@gmail.com
 
 ## Learn cybersecurity
@@ -13,8 +14,13 @@
 - [A Duolingo-style app for cybersecurity](https://blackbatterminal.com/cybersecurity-app-like-duolingo.html): what Blackbat is and how it teaches
 - [The best ways to learn cybersecurity in 2026](https://blackbatterminal.com/best-ways-to-learn-cybersecurity.html): apps, labs and free courses compared
 - [Cybersecurity glossary](https://blackbatterminal.com/cybersecurity-glossary.html): 194 security and networking terms in plain English
+- [How to get into cybersecurity with no experience](https://blackbatterminal.com/how-to-get-into-cybersecurity-with-no-experience.html): skills, first certification and first jobs, with no degree
+- [Is cybersecurity hard to learn?](https://blackbatterminal.com/is-cybersecurity-hard-to-learn.html): an honest answer for beginners
+- [How to become a SOC analyst](https://blackbatterminal.com/soc-analyst-roadmap.html): a step-by-step beginner's roadmap
+- [Security+ vs Network+](https://blackbatterminal.com/security-plus-vs-network-plus.html): which to take first
+- [Network+ study plan](https://blackbatterminal.com/network-plus-study-plan.html): how long to study and an 8-week N10-009 plan
 - [Security+ study plan](https://blackbatterminal.com/security-plus-study-plan.html): how long to study and an 8-week SY0-701 plan
-- [12-week cybersecurity roadmap](https://blackbatterminal.com/roadmap.html)
+- [12-week cybersecurity roadmap](https://blackbatterminal.com/roadmap.html): a free week-by-week plan for beginners
 - [Cybersecurity career quiz](https://blackbatterminal.com/career-quiz.html): which security career fits you
 
 ## Free practice questions
