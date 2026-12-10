@@ -138,7 +138,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #000000;
@@ -1422,6 +1422,193 @@
       .m-sticky.is-visible,
       .m-cta { transition: none; }
     }
+
+    /* Try a question: real app questions, drawn like the app's question screen. */
+    .hero-try {
+      display: inline-flex; align-items: center; gap: 8px;
+      margin-top: 22px; font-size: 14px; color: var(--dt-green);
+      text-decoration: none; border-bottom: 1px dashed rgba(0, 232, 70, 0.5);
+      padding-bottom: 2px;
+    }
+    .hero-try:hover { color: var(--dt-green-bright); border-bottom-style: solid; }
+    .m-try {
+      display: inline-block; margin-top: 14px; font-size: 14px;
+      color: var(--dt-green); text-decoration: none;
+      border-bottom: 1px dashed rgba(0, 232, 70, 0.5);
+    }
+    .tq {
+      --a-green: #00ff41; --a-green-dark: #007117; --a-red: #ff003c; --a-gold: #ffb000;
+      --a-text: #e5e2e1; --a-muted: #b9ccb2; --a-cyan: #29d3ff;
+      max-width: 420px; margin: 0 auto;
+      background: #0a0a0a; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 36px;
+      box-shadow: 0 0 0 6px #101210, 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 60px rgba(0, 255, 65, 0.06);
+      padding: 18px 18px 20px; color: var(--a-text);
+      font-family: "Space Grotesk", system-ui, sans-serif; font-size: 16px; line-height: 1.45;
+      display: flex; flex-direction: column; min-height: 560px;
+    }
+    .tq button { font-family: inherit; }
+    .tq-bar { display: flex; align-items: center; gap: 12px; height: 32px; margin-bottom: 18px; }
+    .tq-back { color: var(--a-green); font-size: 30px; line-height: 1; width: 22px; }
+    .tq-dots { flex: 1; display: flex; justify-content: center; gap: 12px; }
+    .tq-dots span { width: 7px; height: 7px; border-radius: 50%; background: #fff; }
+    .tq-dots span.is-current { animation: tq-breathe 1.4s ease-in-out infinite; }
+    .tq-dots span.is-right, .tq-dots span.is-done { background: var(--a-green); }
+    .tq-dots span.is-miss { background: var(--a-gold); }
+    @keyframes tq-breathe { 50% { transform: scale(1.35); } }
+    .tq-streak { width: 40px; text-align: right; color: var(--a-gold); font-weight: 700; font-size: 15px; }
+    .tq-streak.is-hidden { visibility: hidden; }
+    .tq-body { flex: 1; }
+    .tq-style { display: flex; align-items: center; gap: 8px; color: var(--a-green); font-weight: 500; font-size: 15px; margin: 0 0 6px; }
+    .tq-q { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--a-muted); color: var(--a-muted); font-size: 12px; }
+    .tq-prompt { font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: 19px; line-height: 1.35; color: #fff; margin: 0 0 12px; outline: none; }
+    .tq-help { color: var(--a-muted); font-size: 14px; text-align: center; margin: 0 0 12px; }
+
+    /* Multiple choice: the app's GlowCard, a black core with a green rim glow. */
+    .tq-options { display: grid; gap: 10px; }
+    .tq-glow {
+      position: relative; display: flex; align-items: center; justify-content: center;
+      min-height: 52px; padding: 12px 16px; border-radius: 10px; text-align: center;
+      color: #fff; font-size: 15px; cursor: pointer;
+      border: 1px solid #808080;
+      background:
+        radial-gradient(ellipse 70% 75% at 50% 50%, #000 55%, transparent 100%),
+        linear-gradient(135deg, #328531, #0d2210 50%, #328531);
+    }
+    .tq-glow.is-sel { border-color: var(--a-green); background: radial-gradient(ellipse 75% 70% at 50% 50%, #000 45%, transparent 100%), #23b03f; }
+    .tq-glow.is-right { border-color: var(--a-green); color: var(--a-green); background: radial-gradient(ellipse 75% 70% at 50% 50%, #000 45%, transparent 100%), #23b03f; }
+    .tq-glow.is-wrong { border-color: var(--a-red); color: #ff8aa3; background: radial-gradient(ellipse 75% 70% at 50% 50%, #000 45%, transparent 100%), #b0162f; }
+    .tq-glow.is-muted { opacity: 0.4; }
+    .tq-opt:disabled { cursor: default; }
+
+    /* Picture and match tiles: the app's raised tile with a thick bottom lip. */
+    .tq-duo {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+      text-align: center; color: #fff; font-size: 15px; cursor: pointer;
+      background: #161616; border: 2px solid #3a3a3a; border-bottom: 5px solid #2a2a2a; border-radius: 14px;
+      padding: 12px 10px; transition: transform 120ms ease;
+    }
+    .tq-duo:active:not(:disabled) { transform: translateY(3px); border-bottom-width: 2px; margin-bottom: 3px; }
+    .tq-pics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .tq-pics .tq-duo { min-height: 150px; }
+    .tq-emoji { font-size: 44px; line-height: 1; }
+    .tq-duo.is-sel { border-color: var(--a-cyan); border-bottom-color: #1593b3; background: rgba(41, 211, 255, 0.12); }
+    .tq-duo.is-right { border-color: var(--a-green); border-bottom-color: var(--a-green-dark); background: rgba(0, 255, 65, 0.12); color: var(--a-green); }
+    .tq-duo.is-wrong { border-color: var(--a-red); border-bottom-color: #7a001d; background: rgba(255, 0, 60, 0.12); color: #ff8aa3; }
+    .tq-duo.is-muted { opacity: 0.35; }
+    .tq-match { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 34px; }
+    .tq-cables { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; z-index: 2; }
+    .tq-cable { fill: none; stroke: #00c832; stroke-width: 2.5; stroke-dasharray: 400; stroke-dashoffset: 400; animation: tq-draw 450ms ease forwards; }
+    .tq-plug { fill: #00ff41; }
+    @keyframes tq-draw { to { stroke-dashoffset: 0; } }
+    .tq-tile { min-height: 64px; font-size: 14px; }
+    .tq-tile.is-matched { border-color: #1e4d2a; border-bottom-color: #143a1e; border-bottom-width: 2px; margin-top: 3px; background: #0b160e; color: #5fa374; cursor: default; }
+    .tq-tile.is-shake { border-color: var(--a-red); animation: tq-shake 350ms; }
+    @keyframes tq-shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(5px); } }
+
+    /* Sort into groups: one card at a time above two bins. */
+    .tq-sort-n { text-align: center; font-size: 12px; color: var(--a-muted); margin: 0 0 8px; min-height: 16px; }
+    .tq-sort-slot { position: relative; height: 100px; margin-bottom: 22px; }
+    .tq-sort-behind { position: absolute; left: 14px; right: 14px; top: 8px; height: 92px; border-radius: 14px; border: 2px solid #2a2a2a; background: #111; }
+    .tq-sort-card {
+      position: absolute; inset: 0 0 8px 0; display: flex; align-items: center; justify-content: center;
+      border-radius: 14px; border: 2px solid #3a3a3a; border-bottom: 5px solid #2a2a2a; background: #1a1a1a;
+      color: #fff; font-size: 17px; font-weight: 500;
+    }
+    .tq-sort-card.is-in { animation: tq-pop 260ms cubic-bezier(.3,1.5,.5,1); }
+    @keyframes tq-pop { from { transform: scale(0.6); opacity: 0; } }
+    .tq-bins { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .tq-bin { display: flex; flex-direction: column; align-items: center; gap: 6px; background: none; border: 0; cursor: pointer; padding: 4px; border-radius: 14px; }
+    .tq-bin:active { background: rgba(255, 255, 255, 0.05); }
+    .tq-tub {
+      position: relative; width: 96px; height: 70px; background: #121212;
+      border: 2px solid currentColor; border-top-width: 6px; border-radius: 3px 3px 16px 16px;
+    }
+    .tq-bin--0 { color: #3db8ff; }
+    .tq-bin--1 { color: #b58cff; }
+    .tq-bin.is-gulp .tq-tub { animation: tq-gulp 320ms ease; }
+    @keyframes tq-gulp { 30% { transform: scale(1.1, 0.86); } 70% { transform: scale(0.96, 1.05); } }
+    .tq-badge { position: absolute; top: -16px; right: -14px; min-width: 24px; height: 24px; padding: 0 6px; border-radius: 12px; display: none; color: #0a0a0a; font-size: 13px; font-weight: 700; line-height: 24px; text-align: center; }
+    .tq-bin--0 .tq-badge { background: #3db8ff; }
+    .tq-bin--1 .tq-badge { background: #b58cff; }
+    .tq-badge.is-on { display: block; }
+    .tq-bin-name { font-weight: 700; font-size: 15px; }
+    .tq-rows { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    .tq-rows:empty { display: none; }
+    .tq-rows li { flex-direction: column; align-items: flex-start; gap: 6px; cursor: default; text-align: left; color: #fff; }
+    .tq-tags { display: inline-flex; gap: 8px; }
+    .tq-tag { font-style: normal; font-size: 12px; font-weight: 700; color: #0a0a0a; padding: 2px 9px; border-radius: 999px; }
+    .tq-tag--0 { background: #3db8ff; }
+    .tq-tag--1 { background: #b58cff; }
+    .tq-tag.is-struck { text-decoration: line-through; opacity: 0.7; }
+    .tq-tag--fix { background: var(--a-gold); }
+
+    /* Run the command: the app's terminal pane. */
+    .tq-term { border: 1.5px solid var(--a-green-dark); border-radius: 14px; overflow: hidden; background: #050805; }
+    .tq-term-bar { display: flex; align-items: center; gap: 7px; padding: 10px 14px; background: #121212; font-size: 13px; color: var(--a-muted); font-family: "JetBrains Mono", monospace; }
+    .tq-term-bar i { width: 11px; height: 11px; border-radius: 50%; background: #ff5f57; }
+    .tq-term-bar i:nth-child(2) { background: #febc2e; }
+    .tq-term-bar i:nth-child(3) { background: #28c840; }
+    .tq-term-bar span { margin-left: 6px; flex: 1; }
+    .tq-term-led { width: 11px; height: 11px; border-radius: 50%; background: #3a3a3a; }
+    .tq-term-led.is-ok { background: var(--a-green); }
+    .tq-term-led.is-bad { background: var(--a-red); }
+    .tq-term-line { display: flex; align-items: center; gap: 8px; padding: 16px 14px 4px; font-family: "JetBrains Mono", monospace; font-size: 14px; }
+    .tq-term-ps { color: var(--a-green); white-space: nowrap; }
+    .tq-term-input { flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #fff; font: inherit; caret-color: var(--a-green); }
+    .tq-term-input::placeholder { color: rgba(0, 255, 65, 0.35); }
+    .tq-term-tip { padding: 4px 14px 16px; margin: 0; font-family: "JetBrains Mono", monospace; font-size: 12px; color: rgba(0, 255, 65, 0.5); }
+    .tq-term-out { padding: 0 14px 16px; font-family: "JetBrains Mono", monospace; font-size: 12.5px; color: #d6d6d6; display: grid; gap: 4px; overflow-wrap: anywhere; }
+    .tq-term-out:empty { display: none; }
+    .tq-term-chip { justify-self: start; margin-top: 6px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--a-green-dark); background: #0b2412; color: var(--a-green); }
+    .tq-term-err { color: #ff4d6d; }
+
+    /* Feedback card and the footer button. */
+    .tq-feedback:empty { display: none; }
+    .tq-feedback { margin-top: 16px; }
+    .tq-verdict { border-radius: 12px; padding: 14px 16px; border: 1px solid; }
+    .tq-verdict.is-right { border-color: rgba(0, 255, 65, 0.45); background: #0a1c0e; }
+    .tq-verdict.is-wrong { border-color: rgba(255, 0, 60, 0.5); background: #1c070b; }
+    .tq-verdict-head { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+    .tq-verdict-icon { display: inline-flex; width: 30px; height: 30px; border-radius: 50%; align-items: center; justify-content: center; color: #0a0a0a; }
+    .tq-verdict-icon svg { width: 18px; height: 18px; }
+    .tq-verdict.is-right .tq-verdict-icon { background: var(--a-green); box-shadow: 0 3px 0 var(--a-green-dark); }
+    .tq-verdict.is-wrong .tq-verdict-icon { background: var(--a-red); box-shadow: 0 3px 0 #7a001d; }
+    .tq-verdict strong { font-size: 20px; }
+    .tq-verdict.is-right strong { color: var(--a-green); }
+    .tq-verdict.is-wrong strong { color: var(--a-red); }
+    .tq-answer { margin: 0 0 4px; font-size: 15px; color: #fff; }
+    .tq-answer b { color: #ff8aa3; font-weight: 500; }
+    .tq-answer code { font-family: "JetBrains Mono", monospace; color: var(--a-green); }
+    .tq-verdict p:last-child { margin: 0; font-size: 14px; color: var(--a-muted); }
+    .tq-foot { margin-top: 18px; }
+    .tq-cta {
+      display: flex; align-items: center; justify-content: center; width: 100%; height: 54px; border-radius: 10px; border: 0;
+      background: var(--a-green); color: #0a0a0a; font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 500; font-size: 17px;
+      text-decoration: none; cursor: pointer;
+    }
+    .tq-cta:disabled { background: #0f3d1a; color: rgba(229, 226, 225, 0.45); cursor: default; }
+    .tq-cta.is-white { background: #fff; }
+    .tq-cta.is-ghost { background: transparent; color: var(--a-text); border: 1px solid rgba(255, 255, 255, 0.22); }
+
+    /* Results: the app's lesson-complete screen. */
+    .tq-done { flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding-top: 10px; position: relative; }
+    .tq-done-bat { width: 130px; height: 130px; object-fit: contain; }
+    .tq-perfect { position: absolute; top: 14px; left: calc(50% + 30px); border: 2px solid var(--a-gold); color: var(--a-gold); border-radius: 6px; padding: 2px 8px; font-family: "Space Mono", monospace; font-weight: 700; font-size: 13px; letter-spacing: 0.06em; }
+    .tq-done-rule { width: 40px; height: 2px; background: var(--a-green); margin: 14px 0; }
+    .tq-done-title { font-family: "Space Grotesk", system-ui, sans-serif; font-size: 28px; font-weight: 700; color: var(--a-green); margin: 0 0 6px; }
+    .tq-done-line { color: var(--a-muted); margin: 0 0 20px; }
+    .tq-stats { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; margin-bottom: 22px; }
+    .tq-stats > div { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+    .tq-stats > div + div { border-left: 1px solid #2a2a2a; }
+    .tq-stats small { font-size: 12px; color: var(--a-muted); }
+    .tq-ring { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: conic-gradient(var(--a-green) calc(var(--p) * 1%), #222 0); position: relative; }
+    .tq-ring::before { content: ""; position: absolute; inset: 6px; border-radius: 50%; background: #0a0a0a; }
+    .tq-ring b { position: relative; font-size: 15px; }
+    .tq-stat { font-size: 24px; font-weight: 700; line-height: 64px; }
+    .tq-stat--xp { color: var(--a-gold); }
+    .tq-stat--q { color: var(--a-green); font-size: 20px; }
+    .tq-stores { display: grid; gap: 10px; width: 100%; }
+    .tq-again { margin-top: 14px; background: none; border: 0; color: var(--a-muted); font-size: 14px; text-decoration: underline; cursor: pointer; }
   </style>
   <script>
     /* Phones get one store button for their own platform; see .m-only-* */
@@ -1434,6 +1621,7 @@
     })();
   </script>
   <script src="js/attribution.js" defer></script>
+  <script src="js/try-quiz.js?v=3" defer></script>
 </head>
 <body>
   <header class="dt-header" id="top">
@@ -1495,6 +1683,8 @@
               Watch demo
             </button>
           </div>
+
+          <a class="hero-try" href="#try">&gt;_ Or try a free question first, no download</a>
 
           <div class="hero-proof">
             <div class="hero-proof__rule"></div>
@@ -1574,12 +1764,22 @@
         <span class="hero-copy-tag">CYBERSECURITY LEARNING APP</span>
         <p class="hero-copy-title" id="mobile-hero-headline">Learn cybersecurity. With direction.</p>
         <p class="hero-copy-sub">Daily quizzes, certification practice, and guided lessons for beginners — five minutes a day.</p>
+        <a class="m-try" href="#try">&gt;_ Try a free question first</a>
       </div>
       <ul class="proof-strip" aria-label="Blackbat in numbers">
         <li class="proof-stat"><span class="proof-stat__value">2,000+</span><span class="proof-stat__label">practice questions</span></li>
         <li class="proof-stat"><span class="proof-stat__value">100K+</span><span class="proof-stat__label">video viewers</span></li>
         <li class="proof-stat"><span class="proof-stat__value">60K+</span><span class="proof-stat__label">followers</span></li>
       </ul>
+    </section>
+
+    <section class="content-section" id="try" aria-labelledby="try-heading">
+      <p class="section-label">// TRY_IT</p>
+      <h2 class="section-h2" id="try-heading">Try a question. No download.</h2>
+      <p class="section-intro">Five real beginner questions from the app, one in each style it uses: pictures, sorting, matching, a live terminal and multiple choice. Answer, then see why.</p>
+      <div class="tq" id="try-quiz">
+        <noscript><p>Turn on JavaScript to try the questions, or <a href="#get-the-app">get the app</a>.</p></noscript>
+      </div>
     </section>
 
     <section class="content-section" id="features" aria-labelledby="features-heading">
