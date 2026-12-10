@@ -92,12 +92,20 @@
     return null;
   }
 
-  function start() {
-    Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (link) {
+  function tagStoreLinks(scope) {
+    Array.prototype.forEach.call((scope || document).querySelectorAll('a[href]'), function (link) {
       var store = storeOf(link);
       if (store === 'app_store') tagAppStore(link);
       if (store === 'google_play') tagPlay(link);
     });
+  }
+
+  /* For scripts that add store links later (the try-a-question quiz) or report their own events. */
+  window.bbTrack = send;
+  window.bbTagStoreLinks = tagStoreLinks;
+
+  function start() {
+    tagStoreLinks(document);
 
     document.addEventListener('click', function (e) {
       var link = e.target.closest && e.target.closest('a[href]');
