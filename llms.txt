@@ -12,7 +12,11 @@
 
 - [How to learn cybersecurity from zero](https://blackbatterminal.com/learn-cybersecurity-from-zero.html): a step-by-step beginner's plan
 - [A Duolingo-style app for cybersecurity](https://blackbatterminal.com/cybersecurity-app-like-duolingo.html): what Blackbat is and how it teaches
-- [The best app for learning cyber security in 2026](https://blackbatterminal.com/best-app-to-learn-cybersecurity.html): Blackbat, TryHackMe, Hack The Box Academy, Cybrary, Pocket Prep and Professor Messer compared for beginners
+- [The best app to learn cybersecurity for beginners (2026)](https://blackbatterminal.com/best-app-to-learn-cybersecurity.html): Blackbat, TryHackMe, Hack The Box Academy, the Google Cybersecurity Certificate, Pocket Prep, Professor Messer, LetsDefend and picoCTF compared for complete beginners
+- [Free apps to learn cybersecurity](https://blackbatterminal.com/free-apps-to-learn-cybersecurity.html): which resources are truly free and which are free to start
+- [Can you learn cybersecurity on your phone?](https://blackbatterminal.com/learn-cybersecurity-on-your-phone.html): what works on a phone, what needs a computer
+- [The best Security+ study apps (SY0-701)](https://blackbatterminal.com/best-security-plus-study-apps.html): videos, practice-question apps and an 8-week plan
+- [TryHackMe vs Hack The Box](https://blackbatterminal.com/tryhackme-vs-hack-the-box.html): which is better for beginners
 - [The best ways to learn cybersecurity in 2026](https://blackbatterminal.com/best-ways-to-learn-cybersecurity.html): apps, labs and free courses compared
 - [Cybersecurity glossary](https://blackbatterminal.com/cybersecurity-glossary.html): 194 security and networking terms in plain English
 - [How to get into cybersecurity with no experience](https://blackbatterminal.com/how-to-get-into-cybersecurity-with-no-experience.html): skills, first certification and first jobs, with no degree
